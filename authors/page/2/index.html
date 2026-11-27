@@ -60,6 +60,13 @@
                 <ul role="list" class="-mx-2 space-y-1">
                     <!-- BEGIN app/components/sidebar_item.rb
 -->      <li>
+        <div class="flex items-center py-2">
+          <div aria-hidden="true" class="w-full border-t border-gray-600"></div>
+        </div>
+      </li>
+<!-- END app/components/sidebar_item.rb -->
+                    <!-- BEGIN app/components/sidebar_item.rb
+-->      <li>
         <a href="/guides" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
           <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -111,7 +118,7 @@
 <!-- END app/components/sidebar_item.rb -->
                     <!-- BEGIN app/components/sidebar_item.rb
 -->      <li>
-        <a href="/locations" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
+        <a href="/locations/all" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
           <!-- BEGIN app/components/icon.rb
 -->    <div >
       <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--!Font Awesome Free v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M560.02 32c-1.96 0-3.98.37-5.96 1.16L384.01 96H384L212 35.28A64.252 64.252 0 0 0 191.76 32c-6.69 0-13.37 1.05-19.81 3.14L20.12 87.95A32.006 32.006 0 0 0 0 117.66v346.32C0 473.17 7.53 480 15.99 480c1.96 0 3.97-.37 5.96-1.16L192 416l172 60.71a63.98 63.98 0 0 0 40.05.15l151.83-52.81A31.996 31.996 0 0 0 576 394.34V48.02c0-9.19-7.53-16.02-15.98-16.02zM224 90.42l128 45.19v285.97l-128-45.19V90.42zM48 418.05V129.07l128-44.53v286.2l-.64.23L48 418.05zm480-35.13l-128 44.53V141.26l.64-.24L528 93.95v288.97z"/></svg>
@@ -136,39 +143,6 @@
         <div class="flex items-center py-2">
           <div aria-hidden="true" class="w-full border-t border-gray-600"></div>
         </div>
-      </li>
-<!-- END app/components/sidebar_item.rb -->
-                    <!-- BEGIN app/components/sidebar_item.rb
--->      <li>
-        <a href="/bookmarks" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
-          <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M336 0H48C21.49 0 0 21.49 0 48v464l192-112 192 112V48c0-26.51-21.49-48-48-48zm16 456.287l-160-93.333-160 93.333V48c0-8.822 7.178-16 16-16h288c8.822 0 16 7.178 16 16v408.287z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-          Bookmarks
-        </a>
-      </li>
-<!-- END app/components/sidebar_item.rb -->
-                    <!-- BEGIN app/components/sidebar_item.rb
--->      <li>
-        <a href="/books" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
-          <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M575.11 443.25L461.51 19.06C458.2 6.7 445.61-3.18 430.15.96L414.7 5.1c-6.18 1.66-11.53 6.4-16.06 14.24-14.03 6.94-52.3 17.21-68 18.22-7.84-4.53-14.85-5.96-21.03-4.3l-15.46 4.14c-2.42.65-4.2 1.95-6.15 3.08V32c0-17.67-14.33-32-32-32h-64c-17.67 0-32 14.33-32 32v64h128l101.66 396.94c3.31 12.36 15.9 22.24 31.36 18.1l15.45-4.14c6.18-1.66 11.53-6.4 16.06-14.24 13.91-6.88 52.18-17.2 68-18.22 7.84 4.53 14.85 5.96 21.03 4.3l15.46-4.14c15.45-4.14 21.41-18.99 18.09-31.35zm-134.4-7.06L348.64 92.37l61.82-16.56 92.07 343.82-61.82 16.56zM0 384h128V128H0v256zM96 0H32C14.33 0 0 14.33 0 32v64h128V32c0-17.67-14.33-32-32-32zM0 480c0 17.67 14.33 32 32 32h64c17.67 0 32-14.33 32-32v-64H0v64zm160-96h128V128H160v256zm0 96c0 17.67 14.33 32 32 32h64c17.67 0 32-14.33 32-32v-64H160v64z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-          Books
-        </a>
-      </li>
-<!-- END app/components/sidebar_item.rb -->
-                    <!-- BEGIN app/components/sidebar_item.rb
--->      <li>
-        <a href="/authors" class="bg-white/5 text-gray-400 text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
-          <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M240 208a64 64 0 1 0-64-64 64 64 0 0 0 64 64zm208 176V16a16 16 0 0 0-16-16H80A80 80 0 0 0 0 80v352a80 80 0 0 0 80 80h352a16 16 0 0 0 16-16v-16a16 16 0 0 0-12.9-15.7c-4.2-13-4.2-51.6 0-64.6A16 16 0 0 0 448 384zm-54 80H80a32 32 0 0 1 0-64h314c-2.7 17.3-2.7 46.7 0 64zm6-112H80a79.37 79.37 0 0 0-32 6.7V80a32 32 0 0 1 32-32h320zm-256-32h192a16 16 0 0 0 16-16v-22.4c0-31.81-30.09-57.6-67.2-57.6h-4.95a103.25 103.25 0 0 1-79.7 0h-5c-37.11 0-67.2 25.79-67.2 57.6V304A16 16 0 0 0 144 320z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-          Authors
-        </a>
       </li>
 <!-- END app/components/sidebar_item.rb -->
                 </ul>
@@ -195,6 +169,13 @@
           <ul role="list" class="-mx-2 space-y-1">
               <!-- BEGIN app/components/sidebar_item.rb
 -->      <li>
+        <div class="flex items-center py-2">
+          <div aria-hidden="true" class="w-full border-t border-gray-600"></div>
+        </div>
+      </li>
+<!-- END app/components/sidebar_item.rb -->
+              <!-- BEGIN app/components/sidebar_item.rb
+-->      <li>
         <a href="/guides" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
           <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -246,7 +227,7 @@
 <!-- END app/components/sidebar_item.rb -->
               <!-- BEGIN app/components/sidebar_item.rb
 -->      <li>
-        <a href="/locations" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
+        <a href="/locations/all" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
           <!-- BEGIN app/components/icon.rb
 -->    <div >
       <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--!Font Awesome Free v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M560.02 32c-1.96 0-3.98.37-5.96 1.16L384.01 96H384L212 35.28A64.252 64.252 0 0 0 191.76 32c-6.69 0-13.37 1.05-19.81 3.14L20.12 87.95A32.006 32.006 0 0 0 0 117.66v346.32C0 473.17 7.53 480 15.99 480c1.96 0 3.97-.37 5.96-1.16L192 416l172 60.71a63.98 63.98 0 0 0 40.05.15l151.83-52.81A31.996 31.996 0 0 0 576 394.34V48.02c0-9.19-7.53-16.02-15.98-16.02zM224 90.42l128 45.19v285.97l-128-45.19V90.42zM48 418.05V129.07l128-44.53v286.2l-.64.23L48 418.05zm480-35.13l-128 44.53V141.26l.64-.24L528 93.95v288.97z"/></svg>
@@ -271,39 +252,6 @@
         <div class="flex items-center py-2">
           <div aria-hidden="true" class="w-full border-t border-gray-600"></div>
         </div>
-      </li>
-<!-- END app/components/sidebar_item.rb -->
-              <!-- BEGIN app/components/sidebar_item.rb
--->      <li>
-        <a href="/bookmarks" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
-          <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M336 0H48C21.49 0 0 21.49 0 48v464l192-112 192 112V48c0-26.51-21.49-48-48-48zm16 456.287l-160-93.333-160 93.333V48c0-8.822 7.178-16 16-16h288c8.822 0 16 7.178 16 16v408.287z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-          Bookmarks
-        </a>
-      </li>
-<!-- END app/components/sidebar_item.rb -->
-              <!-- BEGIN app/components/sidebar_item.rb
--->      <li>
-        <a href="/books" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
-          <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M575.11 443.25L461.51 19.06C458.2 6.7 445.61-3.18 430.15.96L414.7 5.1c-6.18 1.66-11.53 6.4-16.06 14.24-14.03 6.94-52.3 17.21-68 18.22-7.84-4.53-14.85-5.96-21.03-4.3l-15.46 4.14c-2.42.65-4.2 1.95-6.15 3.08V32c0-17.67-14.33-32-32-32h-64c-17.67 0-32 14.33-32 32v64h128l101.66 396.94c3.31 12.36 15.9 22.24 31.36 18.1l15.45-4.14c6.18-1.66 11.53-6.4 16.06-14.24 13.91-6.88 52.18-17.2 68-18.22 7.84 4.53 14.85 5.96 21.03 4.3l15.46-4.14c15.45-4.14 21.41-18.99 18.09-31.35zm-134.4-7.06L348.64 92.37l61.82-16.56 92.07 343.82-61.82 16.56zM0 384h128V128H0v256zM96 0H32C14.33 0 0 14.33 0 32v64h128V32c0-17.67-14.33-32-32-32zM0 480c0 17.67 14.33 32 32 32h64c17.67 0 32-14.33 32-32v-64H0v64zm160-96h128V128H160v256zm0 96c0 17.67 14.33 32 32 32h64c17.67 0 32-14.33 32-32v-64H160v64z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-          Books
-        </a>
-      </li>
-<!-- END app/components/sidebar_item.rb -->
-              <!-- BEGIN app/components/sidebar_item.rb
--->      <li>
-        <a href="/authors" class="bg-white/5 text-gray-400 text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
-          <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M240 208a64 64 0 1 0-64-64 64 64 0 0 0 64 64zm208 176V16a16 16 0 0 0-16-16H80A80 80 0 0 0 0 80v352a80 80 0 0 0 80 80h352a16 16 0 0 0 16-16v-16a16 16 0 0 0-12.9-15.7c-4.2-13-4.2-51.6 0-64.6A16 16 0 0 0 448 384zm-54 80H80a32 32 0 0 1 0-64h314c-2.7 17.3-2.7 46.7 0 64zm6-112H80a79.37 79.37 0 0 0-32 6.7V80a32 32 0 0 1 32-32h320zm-256-32h192a16 16 0 0 0 16-16v-22.4c0-31.81-30.09-57.6-67.2-57.6h-4.95a103.25 103.25 0 0 1-79.7 0h-5c-37.11 0-67.2 25.79-67.2 57.6V304A16 16 0 0 0 144 320z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-          Authors
-        </a>
       </li>
 <!-- END app/components/sidebar_item.rb -->
           </ul>
@@ -420,2106 +368,2106 @@
             </tr>
           </thead>
           <tbody>
-              <tr id="table-4-row-2" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                <tr id="table-4-row-2" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/99">
         Glen Hirshberg
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        232
-                  </td>
-              </tr>
-              <tr id="table-4-row-3" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          232
+                    </td>
+                </tr>
+                <tr id="table-4-row-3" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/100">
         Grady Hendrix
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        240
-                  </td>
-              </tr>
-              <tr id="table-4-row-4" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          240
+                    </td>
+                </tr>
+                <tr id="table-4-row-4" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/101">
         Greg Egan
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        256
-                  </td>
-              </tr>
-              <tr id="table-4-row-5" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          256
+                    </td>
+                </tr>
+                <tr id="table-4-row-5" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/102">
         Gus Moreno
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        272
-                  </td>
-              </tr>
-              <tr id="table-4-row-6" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          272
+                    </td>
+                </tr>
+                <tr id="table-4-row-6" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/103">
         Gustave Dore
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        241
-                  </td>
-              </tr>
-              <tr id="table-4-row-7" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          241
+                    </td>
+                </tr>
+                <tr id="table-4-row-7" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/104">
         Gwyneth Jones
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        240
-                  </td>
-              </tr>
-              <tr id="table-4-row-8" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          240
+                    </td>
+                </tr>
+                <tr id="table-4-row-8" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/105">
         Hal Duncan
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        480
-                  </td>
-              </tr>
-              <tr id="table-4-row-9" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          480
+                    </td>
+                </tr>
+                <tr id="table-4-row-9" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/106">
         Haruki Murakami
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        2
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        922
-                  </td>
-              </tr>
-              <tr id="table-4-row-10" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          2
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          922
+                    </td>
+                </tr>
+                <tr id="table-4-row-10" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/107">
         Hayao Miyazaki
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        208
-                  </td>
-              </tr>
-              <tr id="table-4-row-11" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          208
+                    </td>
+                </tr>
+                <tr id="table-4-row-11" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/108">
         Hildur Knútsdóttir
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        208
-                  </td>
-              </tr>
-              <tr id="table-4-row-12" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          208
+                    </td>
+                </tr>
+                <tr id="table-4-row-12" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/109">
         Hiron Ennes
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        336
-                  </td>
-              </tr>
-              <tr id="table-4-row-13" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          336
+                    </td>
+                </tr>
+                <tr id="table-4-row-13" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/110">
         Hugh Howey
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        2
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        894
-                  </td>
-              </tr>
-              <tr id="table-4-row-14" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          2
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          894
+                    </td>
+                </tr>
+                <tr id="table-4-row-14" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/111">
         Iain M. Banks
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        4
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1922
-                  </td>
-              </tr>
-              <tr id="table-4-row-15" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          4
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1922
+                    </td>
+                </tr>
+                <tr id="table-4-row-15" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/112">
         Ian McDonald
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        4
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1769
-                  </td>
-              </tr>
-              <tr id="table-4-row-16" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          4
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1769
+                    </td>
+                </tr>
+                <tr id="table-4-row-16" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/113">
         Ian R. MacLeod
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        232
-                  </td>
-              </tr>
-              <tr id="table-4-row-17" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          232
+                    </td>
+                </tr>
+                <tr id="table-4-row-17" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/114">
         Ilia Mikhailov
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        0
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        0
-                  </td>
-              </tr>
-              <tr id="table-4-row-18" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          0
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          0
+                    </td>
+                </tr>
+                <tr id="table-4-row-18" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/115">
         Inga ABELE
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        310
-                  </td>
-              </tr>
-              <tr id="table-4-row-19" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          310
+                    </td>
+                </tr>
+                <tr id="table-4-row-19" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/116">
         Izzy Wasserstein
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        204
-                  </td>
-              </tr>
-              <tr id="table-4-row-20" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          204
+                    </td>
+                </tr>
+                <tr id="table-4-row-20" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/117">
         Jack Cady
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        239
-                  </td>
-              </tr>
-              <tr id="table-4-row-21" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          239
+                    </td>
+                </tr>
+                <tr id="table-4-row-21" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/118">
         Jack Vance
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        752
-                  </td>
-              </tr>
-              <tr id="table-4-row-22" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          752
+                    </td>
+                </tr>
+                <tr id="table-4-row-22" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/119">
         Jacqueline Carey
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        912
-                  </td>
-              </tr>
-              <tr id="table-4-row-23" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          912
+                    </td>
+                </tr>
+                <tr id="table-4-row-23" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/121">
         James D Jenkins
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        328
-                  </td>
-              </tr>
-              <tr id="table-4-row-24" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          328
+                    </td>
+                </tr>
+                <tr id="table-4-row-24" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/120">
         James D. and Ryan Cagle (editors) Jenkins
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        0
-                  </td>
-              </tr>
-              <tr id="table-4-row-25" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          0
+                    </td>
+                </tr>
+                <tr id="table-4-row-25" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/122">
         James S. A. Corey
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        624
-                  </td>
-              </tr>
-              <tr id="table-4-row-26" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          624
+                    </td>
+                </tr>
+                <tr id="table-4-row-26" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/123">
         James S.A. Corey
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        592
-                  </td>
-              </tr>
-              <tr id="table-4-row-27" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          592
+                    </td>
+                </tr>
+                <tr id="table-4-row-27" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/124">
         Jay Lake
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        368
-                  </td>
-              </tr>
-              <tr id="table-4-row-28" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          368
+                    </td>
+                </tr>
+                <tr id="table-4-row-28" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/125">
         Jayme Lynn Blaschke
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        198
-                  </td>
-              </tr>
-              <tr id="table-4-row-29" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          198
+                    </td>
+                </tr>
+                <tr id="table-4-row-29" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/126">
         Jeff VanderMeer
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        7
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1563
-                  </td>
-              </tr>
-              <tr id="table-4-row-30" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          7
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1563
+                    </td>
+                </tr>
+                <tr id="table-4-row-30" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/288">
         Jenny Kiefer
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        302
-                  </td>
-              </tr>
-              <tr id="table-4-row-31" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          302
+                    </td>
+                </tr>
+                <tr id="table-4-row-31" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/127">
         Jeremy C. Shipp
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        112
-                  </td>
-              </tr>
-              <tr id="table-4-row-32" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          112
+                    </td>
+                </tr>
+                <tr id="table-4-row-32" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/295">
         Jess Kidd
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        400
-                  </td>
-              </tr>
-              <tr id="table-4-row-33" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          400
+                    </td>
+                </tr>
+                <tr id="table-4-row-33" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/128">
         Jhumpa Lahiri
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        198
-                  </td>
-              </tr>
-              <tr id="table-4-row-34" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          198
+                    </td>
+                </tr>
+                <tr id="table-4-row-34" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/129">
         Joan Aiken
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        256
-                  </td>
-              </tr>
-              <tr id="table-4-row-35" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          256
+                    </td>
+                </tr>
+                <tr id="table-4-row-35" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/130">
         Joe Abercrombie
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        4
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        2273
-                  </td>
-              </tr>
-              <tr id="table-4-row-36" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          4
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          2273
+                    </td>
+                </tr>
+                <tr id="table-4-row-36" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/131">
         Joe Hill
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        2
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        880
-                  </td>
-              </tr>
-              <tr id="table-4-row-37" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          2
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          880
+                    </td>
+                </tr>
+                <tr id="table-4-row-37" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/132">
         Joe Ide
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        3
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1024
-                  </td>
-              </tr>
-              <tr id="table-4-row-38" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          3
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1024
+                    </td>
+                </tr>
+                <tr id="table-4-row-38" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/133">
         Joe R. Lansdale
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        2
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        470
-                  </td>
-              </tr>
-              <tr id="table-4-row-39" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          2
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          470
+                    </td>
+                </tr>
+                <tr id="table-4-row-39" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/134">
         Joe Stech
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        98
-                  </td>
-              </tr>
-              <tr id="table-4-row-40" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          98
+                    </td>
+                </tr>
+                <tr id="table-4-row-40" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/135">
         John Crowley
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        560
-                  </td>
-              </tr>
-              <tr id="table-4-row-41" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          560
+                    </td>
+                </tr>
+                <tr id="table-4-row-41" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/136">
         John Irving
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        640
-                  </td>
-              </tr>
-              <tr id="table-4-row-42" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          640
+                    </td>
+                </tr>
+                <tr id="table-4-row-42" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/137">
         John Langan
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        3
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        620
-                  </td>
-              </tr>
-              <tr id="table-4-row-43" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          3
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          620
+                    </td>
+                </tr>
+                <tr id="table-4-row-43" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/138">
         John Scalzi
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        3
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1024
-                  </td>
-              </tr>
-              <tr id="table-4-row-44" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          3
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1024
+                    </td>
+                </tr>
+                <tr id="table-4-row-44" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/139">
         Jonathan Lethem
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        528
-                  </td>
-              </tr>
-              <tr id="table-4-row-45" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          528
+                    </td>
+                </tr>
+                <tr id="table-4-row-45" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/140">
         Jonathan Strahan
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        3
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1256
-                  </td>
-              </tr>
-              <tr id="table-4-row-46" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          3
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1256
+                    </td>
+                </tr>
+                <tr id="table-4-row-46" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/141">
         Jorge Luis Borges
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        576
-                  </td>
-              </tr>
-              <tr id="table-4-row-47" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          576
+                    </td>
+                </tr>
+                <tr id="table-4-row-47" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/142">
         Josiah Bancroft
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        5
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        2528
-                  </td>
-              </tr>
-              <tr id="table-4-row-48" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          5
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          2528
+                    </td>
+                </tr>
+                <tr id="table-4-row-48" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/143">
         Juan José Saer
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        177
-                  </td>
-              </tr>
-              <tr id="table-4-row-49" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          177
+                    </td>
+                </tr>
+                <tr id="table-4-row-49" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/144">
         Kameron Hurley
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        2
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        588
-                  </td>
-              </tr>
-              <tr id="table-4-row-50" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          2
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          588
+                    </td>
+                </tr>
+                <tr id="table-4-row-50" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/145">
         Katharine Duckett
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        492
-                  </td>
-              </tr>
-              <tr id="table-4-row-51" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          492
+                    </td>
+                </tr>
+                <tr id="table-4-row-51" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/146">
         Katharine Kerr
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        480
-                  </td>
-              </tr>
-              <tr id="table-4-row-52" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          480
+                    </td>
+                </tr>
+                <tr id="table-4-row-52" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/147">
         Kay Kenyon
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        3
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1343
-                  </td>
-              </tr>
-              <tr id="table-4-row-53" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          3
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1343
+                    </td>
+                </tr>
+                <tr id="table-4-row-53" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/148">
         Kazuo Ishiguro
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        3
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        823
-                  </td>
-              </tr>
-              <tr id="table-4-row-54" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          3
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          823
+                    </td>
+                </tr>
+                <tr id="table-4-row-54" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/149">
         Keith Arem
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        120
-                  </td>
-              </tr>
-              <tr id="table-4-row-55" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          120
+                    </td>
+                </tr>
+                <tr id="table-4-row-55" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/150">
         Kelley Armstrong
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        304
-                  </td>
-              </tr>
-              <tr id="table-4-row-56" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          304
+                    </td>
+                </tr>
+                <tr id="table-4-row-56" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/291">
         Kelly Barnhill
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        128
-                  </td>
-              </tr>
-              <tr id="table-4-row-57" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          128
+                    </td>
+                </tr>
+                <tr id="table-4-row-57" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/151">
         Ken Liu
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        640
-                  </td>
-              </tr>
-              <tr id="table-4-row-58" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          640
+                    </td>
+                </tr>
+                <tr id="table-4-row-58" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/152">
         Kevin J. Anderson
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        672
-                  </td>
-              </tr>
-              <tr id="table-4-row-59" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          672
+                    </td>
+                </tr>
+                <tr id="table-4-row-59" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/153">
         Kiersten White
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        2
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        576
-                  </td>
-              </tr>
-              <tr id="table-4-row-60" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          2
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          576
+                    </td>
+                </tr>
+                <tr id="table-4-row-60" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/154">
         Kimon Nicolaides
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        240
-                  </td>
-              </tr>
-              <tr id="table-4-row-61" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          240
+                    </td>
+                </tr>
+                <tr id="table-4-row-61" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/155">
         Laird Barron
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        4
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1304
-                  </td>
-              </tr>
-              <tr id="table-4-row-62" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          4
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1304
+                    </td>
+                </tr>
+                <tr id="table-4-row-62" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/156">
         Laurie J. Marks
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        4
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1528
-                  </td>
-              </tr>
-              <tr id="table-4-row-63" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          4
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1528
+                    </td>
+                </tr>
+                <tr id="table-4-row-63" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/157">
         Lavie Tidhar
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        2
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        672
-                  </td>
-              </tr>
-              <tr id="table-4-row-64" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          2
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          672
+                    </td>
+                </tr>
+                <tr id="table-4-row-64" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/158">
         Leena Krohn
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        128
-                  </td>
-              </tr>
-              <tr id="table-4-row-65" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          128
+                    </td>
+                </tr>
+                <tr id="table-4-row-65" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/159">
         Ling Ma
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        304
-                  </td>
-              </tr>
-              <tr id="table-4-row-66" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          304
+                    </td>
+                </tr>
+                <tr id="table-4-row-66" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/160">
         Liz Williams
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        3
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        512
-                  </td>
-              </tr>
-              <tr id="table-4-row-67" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          3
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          512
+                    </td>
+                </tr>
+                <tr id="table-4-row-67" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/161">
         Lloyd Alexander
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        767
-                  </td>
-              </tr>
-              <tr id="table-4-row-68" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          767
+                    </td>
+                </tr>
+                <tr id="table-4-row-68" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/162">
         Luca Bonmassar
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        0
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        0
-                  </td>
-              </tr>
-              <tr id="table-4-row-69" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          0
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          0
+                    </td>
+                </tr>
+                <tr id="table-4-row-69" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/163">
         Lucius Shepard
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        432
-                  </td>
-              </tr>
-              <tr id="table-4-row-70" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          432
+                    </td>
+                </tr>
+                <tr id="table-4-row-70" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/164">
         Lucy Taylor
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        385
-                  </td>
-              </tr>
-              <tr id="table-4-row-71" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          385
+                    </td>
+                </tr>
+                <tr id="table-4-row-71" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/165">
         M. John Harrison
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        480
-                  </td>
-              </tr>
-              <tr id="table-4-row-72" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          480
+                    </td>
+                </tr>
+                <tr id="table-4-row-72" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/166">
         M. L. Rio
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        144
-                  </td>
-              </tr>
-              <tr id="table-4-row-73" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          144
+                    </td>
+                </tr>
+                <tr id="table-4-row-73" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/167">
         Madeleine L&#39;Engle
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        646
-                  </td>
-              </tr>
-              <tr id="table-4-row-74" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          646
+                    </td>
+                </tr>
+                <tr id="table-4-row-74" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/168">
         Margaret Atwood
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        2
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        832
-                  </td>
-              </tr>
-              <tr id="table-4-row-75" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          2
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          832
+                    </td>
+                </tr>
+                <tr id="table-4-row-75" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/169">
         Margaret Killjoy
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        479
-                  </td>
-              </tr>
-              <tr id="table-4-row-76" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          479
+                    </td>
+                </tr>
+                <tr id="table-4-row-76" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/170">
         Maria Dahvana Headley
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        176
-                  </td>
-              </tr>
-              <tr id="table-4-row-77" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          176
+                    </td>
+                </tr>
+                <tr id="table-4-row-77" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/171">
         Mark Teppo
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        384
-                  </td>
-              </tr>
-              <tr id="table-4-row-78" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          384
+                    </td>
+                </tr>
+                <tr id="table-4-row-78" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/172">
         Marlon James
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        2
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1296
-                  </td>
-              </tr>
-              <tr id="table-4-row-79" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          2
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1296
+                    </td>
+                </tr>
+                <tr id="table-4-row-79" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/173">
         Martha Wells
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        7
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1432
-                  </td>
-              </tr>
-              <tr id="table-4-row-80" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          7
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1432
+                    </td>
+                </tr>
+                <tr id="table-4-row-80" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/174">
         Matt Haig
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        304
-                  </td>
-              </tr>
-              <tr id="table-4-row-81" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          304
+                    </td>
+                </tr>
+                <tr id="table-4-row-81" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/175">
         Matt Syp
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        0
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        0
-                  </td>
-              </tr>
-              <tr id="table-4-row-82" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          0
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          0
+                    </td>
+                </tr>
+                <tr id="table-4-row-82" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/176">
         Matthew Hughes
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        2
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        512
-                  </td>
-              </tr>
-              <tr id="table-4-row-83" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          2
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          512
+                    </td>
+                </tr>
+                <tr id="table-4-row-83" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/177">
         Matthew Rossi
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        272
-                  </td>
-              </tr>
-              <tr id="table-4-row-84" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          272
+                    </td>
+                </tr>
+                <tr id="table-4-row-84" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/178">
         Matthew Skelton
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        240
-                  </td>
-              </tr>
-              <tr id="table-4-row-85" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          240
+                    </td>
+                </tr>
+                <tr id="table-4-row-85" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/179">
         Maureen F. McHugh
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        2
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        543
-                  </td>
-              </tr>
-              <tr id="table-4-row-86" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          2
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          543
+                    </td>
+                </tr>
+                <tr id="table-4-row-86" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/180">
         Megan E. O&#39;Keefe
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        544
-                  </td>
-              </tr>
-              <tr id="table-4-row-87" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          544
+                    </td>
+                </tr>
+                <tr id="table-4-row-87" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/181">
         Mercè Rodoreda
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        230
-                  </td>
-              </tr>
-              <tr id="table-4-row-88" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          230
+                    </td>
+                </tr>
+                <tr id="table-4-row-88" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/182">
         Michael A. Cusumano
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        320
-                  </td>
-              </tr>
-              <tr id="table-4-row-89" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          320
+                    </td>
+                </tr>
+                <tr id="table-4-row-89" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/183">
         Michael Moorcock
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        206
-                  </td>
-              </tr>
-              <tr id="table-4-row-90" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          206
+                    </td>
+                </tr>
+                <tr id="table-4-row-90" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/184">
         Michael Swanwick
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        8
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1449
-                  </td>
-              </tr>
-              <tr id="table-4-row-91" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          8
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1449
+                    </td>
+                </tr>
+                <tr id="table-4-row-91" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/185">
         Michelle Paver
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        3
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        560
-                  </td>
-              </tr>
-              <tr id="table-4-row-92" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          3
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          560
+                    </td>
+                </tr>
+                <tr id="table-4-row-92" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/186">
         Mike Bouscaren
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        212
-                  </td>
-              </tr>
-              <tr id="table-4-row-93" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          212
+                    </td>
+                </tr>
+                <tr id="table-4-row-93" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/187">
         Mohsin Hamid
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        240
-                  </td>
-              </tr>
-              <tr id="table-4-row-94" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          240
+                    </td>
+                </tr>
+                <tr id="table-4-row-94" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/188">
         N. K. Jemisin
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        7
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        2896
-                  </td>
-              </tr>
-              <tr id="table-4-row-95" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          7
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          2896
+                    </td>
+                </tr>
+                <tr id="table-4-row-95" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/198">
         N.K. Jemisin
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        432
-                  </td>
-              </tr>
-              <tr id="table-4-row-96" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          432
+                    </td>
+                </tr>
+                <tr id="table-4-row-96" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/189">
         Nancy Kress
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        189
-                  </td>
-              </tr>
-              <tr id="table-4-row-97" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          189
+                    </td>
+                </tr>
+                <tr id="table-4-row-97" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/190">
         Naomi Novik
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        272
-                  </td>
-              </tr>
-              <tr id="table-4-row-98" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          272
+                    </td>
+                </tr>
+                <tr id="table-4-row-98" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/191">
         Neal Ford
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        170
-                  </td>
-              </tr>
-              <tr id="table-4-row-99" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          170
+                    </td>
+                </tr>
+                <tr id="table-4-row-99" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/192">
         Neal Jamison
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        288
-                  </td>
-              </tr>
-              <tr id="table-4-row-100" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          288
+                    </td>
+                </tr>
+                <tr id="table-4-row-100" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/193">
         Neal Stephenson
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        0
-                  </td>
-              </tr>
-              <tr id="table-4-row-101" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        <!-- BEGIN app/components/link.rb
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          0
+                    </td>
+                </tr>
+                <tr id="table-4-row-101" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          <!-- BEGIN app/components/link.rb
 -->    <a href="/authors/194">
         Neil Clarke
     </a><!-- END app/components/link.rb -->
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        2
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        1260
-                  </td>
-              </tr>
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          2
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          1260
+                    </td>
+                </tr>
           </tbody>
         </table>
       </div>
@@ -2577,9 +2525,6 @@
             &copy; 2026 Jeremy Day. All rights reserved.
           </p>
 
-            <p class="mt-8 text-center text-sm/6 text-gray-600 md:order-1 md:mt-0">
-              Published on November 8, 2026.
-            </p>
         </div>
       </div>
     </footer>

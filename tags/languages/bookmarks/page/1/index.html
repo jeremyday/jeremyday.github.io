@@ -60,6 +60,13 @@
                 <ul role="list" class="-mx-2 space-y-1">
                     <!-- BEGIN app/components/sidebar_item.rb
 -->      <li>
+        <div class="flex items-center py-2">
+          <div aria-hidden="true" class="w-full border-t border-gray-600"></div>
+        </div>
+      </li>
+<!-- END app/components/sidebar_item.rb -->
+                    <!-- BEGIN app/components/sidebar_item.rb
+-->      <li>
         <a href="/guides" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
           <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -111,7 +118,7 @@
 <!-- END app/components/sidebar_item.rb -->
                     <!-- BEGIN app/components/sidebar_item.rb
 -->      <li>
-        <a href="/locations" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
+        <a href="/locations/all" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
           <!-- BEGIN app/components/icon.rb
 -->    <div >
       <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--!Font Awesome Free v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M560.02 32c-1.96 0-3.98.37-5.96 1.16L384.01 96H384L212 35.28A64.252 64.252 0 0 0 191.76 32c-6.69 0-13.37 1.05-19.81 3.14L20.12 87.95A32.006 32.006 0 0 0 0 117.66v346.32C0 473.17 7.53 480 15.99 480c1.96 0 3.97-.37 5.96-1.16L192 416l172 60.71a63.98 63.98 0 0 0 40.05.15l151.83-52.81A31.996 31.996 0 0 0 576 394.34V48.02c0-9.19-7.53-16.02-15.98-16.02zM224 90.42l128 45.19v285.97l-128-45.19V90.42zM48 418.05V129.07l128-44.53v286.2l-.64.23L48 418.05zm480-35.13l-128 44.53V141.26l.64-.24L528 93.95v288.97z"/></svg>
@@ -136,39 +143,6 @@
         <div class="flex items-center py-2">
           <div aria-hidden="true" class="w-full border-t border-gray-600"></div>
         </div>
-      </li>
-<!-- END app/components/sidebar_item.rb -->
-                    <!-- BEGIN app/components/sidebar_item.rb
--->      <li>
-        <a href="/bookmarks" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
-          <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M336 0H48C21.49 0 0 21.49 0 48v464l192-112 192 112V48c0-26.51-21.49-48-48-48zm16 456.287l-160-93.333-160 93.333V48c0-8.822 7.178-16 16-16h288c8.822 0 16 7.178 16 16v408.287z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-          Bookmarks
-        </a>
-      </li>
-<!-- END app/components/sidebar_item.rb -->
-                    <!-- BEGIN app/components/sidebar_item.rb
--->      <li>
-        <a href="/books" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
-          <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M575.11 443.25L461.51 19.06C458.2 6.7 445.61-3.18 430.15.96L414.7 5.1c-6.18 1.66-11.53 6.4-16.06 14.24-14.03 6.94-52.3 17.21-68 18.22-7.84-4.53-14.85-5.96-21.03-4.3l-15.46 4.14c-2.42.65-4.2 1.95-6.15 3.08V32c0-17.67-14.33-32-32-32h-64c-17.67 0-32 14.33-32 32v64h128l101.66 396.94c3.31 12.36 15.9 22.24 31.36 18.1l15.45-4.14c6.18-1.66 11.53-6.4 16.06-14.24 13.91-6.88 52.18-17.2 68-18.22 7.84 4.53 14.85 5.96 21.03 4.3l15.46-4.14c15.45-4.14 21.41-18.99 18.09-31.35zm-134.4-7.06L348.64 92.37l61.82-16.56 92.07 343.82-61.82 16.56zM0 384h128V128H0v256zM96 0H32C14.33 0 0 14.33 0 32v64h128V32c0-17.67-14.33-32-32-32zM0 480c0 17.67 14.33 32 32 32h64c17.67 0 32-14.33 32-32v-64H0v64zm160-96h128V128H160v256zm0 96c0 17.67 14.33 32 32 32h64c17.67 0 32-14.33 32-32v-64H160v64z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-          Books
-        </a>
-      </li>
-<!-- END app/components/sidebar_item.rb -->
-                    <!-- BEGIN app/components/sidebar_item.rb
--->      <li>
-        <a href="/authors" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
-          <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M240 208a64 64 0 1 0-64-64 64 64 0 0 0 64 64zm208 176V16a16 16 0 0 0-16-16H80A80 80 0 0 0 0 80v352a80 80 0 0 0 80 80h352a16 16 0 0 0 16-16v-16a16 16 0 0 0-12.9-15.7c-4.2-13-4.2-51.6 0-64.6A16 16 0 0 0 448 384zm-54 80H80a32 32 0 0 1 0-64h314c-2.7 17.3-2.7 46.7 0 64zm6-112H80a79.37 79.37 0 0 0-32 6.7V80a32 32 0 0 1 32-32h320zm-256-32h192a16 16 0 0 0 16-16v-22.4c0-31.81-30.09-57.6-67.2-57.6h-4.95a103.25 103.25 0 0 1-79.7 0h-5c-37.11 0-67.2 25.79-67.2 57.6V304A16 16 0 0 0 144 320z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-          Authors
-        </a>
       </li>
 <!-- END app/components/sidebar_item.rb -->
                 </ul>
@@ -195,6 +169,13 @@
           <ul role="list" class="-mx-2 space-y-1">
               <!-- BEGIN app/components/sidebar_item.rb
 -->      <li>
+        <div class="flex items-center py-2">
+          <div aria-hidden="true" class="w-full border-t border-gray-600"></div>
+        </div>
+      </li>
+<!-- END app/components/sidebar_item.rb -->
+              <!-- BEGIN app/components/sidebar_item.rb
+-->      <li>
         <a href="/guides" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
           <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -246,7 +227,7 @@
 <!-- END app/components/sidebar_item.rb -->
               <!-- BEGIN app/components/sidebar_item.rb
 -->      <li>
-        <a href="/locations" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
+        <a href="/locations/all" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
           <!-- BEGIN app/components/icon.rb
 -->    <div >
       <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--!Font Awesome Free v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M560.02 32c-1.96 0-3.98.37-5.96 1.16L384.01 96H384L212 35.28A64.252 64.252 0 0 0 191.76 32c-6.69 0-13.37 1.05-19.81 3.14L20.12 87.95A32.006 32.006 0 0 0 0 117.66v346.32C0 473.17 7.53 480 15.99 480c1.96 0 3.97-.37 5.96-1.16L192 416l172 60.71a63.98 63.98 0 0 0 40.05.15l151.83-52.81A31.996 31.996 0 0 0 576 394.34V48.02c0-9.19-7.53-16.02-15.98-16.02zM224 90.42l128 45.19v285.97l-128-45.19V90.42zM48 418.05V129.07l128-44.53v286.2l-.64.23L48 418.05zm480-35.13l-128 44.53V141.26l.64-.24L528 93.95v288.97z"/></svg>
@@ -271,39 +252,6 @@
         <div class="flex items-center py-2">
           <div aria-hidden="true" class="w-full border-t border-gray-600"></div>
         </div>
-      </li>
-<!-- END app/components/sidebar_item.rb -->
-              <!-- BEGIN app/components/sidebar_item.rb
--->      <li>
-        <a href="/bookmarks" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
-          <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M336 0H48C21.49 0 0 21.49 0 48v464l192-112 192 112V48c0-26.51-21.49-48-48-48zm16 456.287l-160-93.333-160 93.333V48c0-8.822 7.178-16 16-16h288c8.822 0 16 7.178 16 16v408.287z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-          Bookmarks
-        </a>
-      </li>
-<!-- END app/components/sidebar_item.rb -->
-              <!-- BEGIN app/components/sidebar_item.rb
--->      <li>
-        <a href="/books" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
-          <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M575.11 443.25L461.51 19.06C458.2 6.7 445.61-3.18 430.15.96L414.7 5.1c-6.18 1.66-11.53 6.4-16.06 14.24-14.03 6.94-52.3 17.21-68 18.22-7.84-4.53-14.85-5.96-21.03-4.3l-15.46 4.14c-2.42.65-4.2 1.95-6.15 3.08V32c0-17.67-14.33-32-32-32h-64c-17.67 0-32 14.33-32 32v64h128l101.66 396.94c3.31 12.36 15.9 22.24 31.36 18.1l15.45-4.14c6.18-1.66 11.53-6.4 16.06-14.24 13.91-6.88 52.18-17.2 68-18.22 7.84 4.53 14.85 5.96 21.03 4.3l15.46-4.14c15.45-4.14 21.41-18.99 18.09-31.35zm-134.4-7.06L348.64 92.37l61.82-16.56 92.07 343.82-61.82 16.56zM0 384h128V128H0v256zM96 0H32C14.33 0 0 14.33 0 32v64h128V32c0-17.67-14.33-32-32-32zM0 480c0 17.67 14.33 32 32 32h64c17.67 0 32-14.33 32-32v-64H0v64zm160-96h128V128H160v256zm0 96c0 17.67 14.33 32 32 32h64c17.67 0 32-14.33 32-32v-64H160v64z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-          Books
-        </a>
-      </li>
-<!-- END app/components/sidebar_item.rb -->
-              <!-- BEGIN app/components/sidebar_item.rb
--->      <li>
-        <a href="/authors" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
-          <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M240 208a64 64 0 1 0-64-64 64 64 0 0 0 64 64zm208 176V16a16 16 0 0 0-16-16H80A80 80 0 0 0 0 80v352a80 80 0 0 0 80 80h352a16 16 0 0 0 16-16v-16a16 16 0 0 0-12.9-15.7c-4.2-13-4.2-51.6 0-64.6A16 16 0 0 0 448 384zm-54 80H80a32 32 0 0 1 0-64h314c-2.7 17.3-2.7 46.7 0 64zm6-112H80a79.37 79.37 0 0 0-32 6.7V80a32 32 0 0 1 32-32h320zm-256-32h192a16 16 0 0 0 16-16v-22.4c0-31.81-30.09-57.6-67.2-57.6h-4.95a103.25 103.25 0 0 1-79.7 0h-5c-37.11 0-67.2 25.79-67.2 57.6V304A16 16 0 0 0 144 320z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-          Authors
-        </a>
       </li>
 <!-- END app/components/sidebar_item.rb -->
           </ul>
@@ -440,7 +388,7 @@
 -->      <div class="overflow-x-auto -mx-4 mt-10 ring-1 ring-gray-300 sm:mx-0 sm:rounded-lg">
         <table class="relative min-w-full divide-y divide-gray-300">
           <thead>
-            <tr id="table-39753-row-1" class="even:bg-gray-50">
+            <tr id="table-39980-row-1" class="even:bg-gray-50">
                 <th class="px-3 py-3.5 text-left text-sm font-semibold text-gray-900">
                   Title
                 </th>
@@ -453,17 +401,17 @@
             </tr>
           </thead>
           <tbody>
-              <tr id="table-39753-row-2" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+                <tr id="table-39980-row-2" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/217">
         Learn European Portuguese | Practice Portuguese
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="https://www.practiceportuguese.com/">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -472,43 +420,43 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        10/15/2025
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          10/15/2025
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2025">
         2025
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/portuguese">
         Portuguese
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-3" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-3" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/1005">
         Strong static typing, a hill I&#39;m willing to die on...
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="https://www.svix.com/blog/strong-typing-hill-to-die-on/">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -517,55 +465,55 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        10/06/2023
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          10/06/2023
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2023">
         2023
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/article">
         Article
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/javascript">
         Javascript
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/rust">
         Rust
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-4" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-4" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/1504">
         chreke&#39;s blog - Little Languages Are The Future Of Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="https://chreke.com/little-languages.html">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -574,51 +522,51 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        12/01/2022
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          12/01/2022
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2022">
         2022
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/article">
         Article
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/dsl">
         Dsl
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-5" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-5" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/6693">
         A Philosophy of Programming Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="http://blog.mjburgess.co.uk/2013/05/a-philosophy-of-programing-languages.html">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -627,47 +575,47 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        05/09/2013
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          05/09/2013
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2013">
         2013
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/ifttt">
         Ifttt
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-6" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-6" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/8478">
         The Swift Parallel Scripting Language
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="http://www.ci.uchicago.edu/swift/main/">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -676,59 +624,59 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        05/31/2012
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          05/31/2012
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2012">
         2012
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/scripting">
         Scripting
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/ifttt">
         Ifttt
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/googlereader">
         Googlereader
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/swift">
         Swift
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-7" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-7" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/8483">
         loop - a programming language
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="http://looplang.org/">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -737,51 +685,51 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        05/30/2012
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          05/30/2012
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2012">
         2012
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/loop">
         Loop
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/jvm">
         Jvm
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-8" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-8" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/8925">
         Udacity - Educating the 21st Century
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="http://www.udacity.com/">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -790,55 +738,55 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        03/16/2012
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          03/16/2012
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/ai">
         AI
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/education">
         Education
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2012">
         2012
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/computerscience">
         Computerscience
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-9" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-9" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/10765">
         The Gosu Programming Language
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="http://gosu-lang.org/">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -847,67 +795,67 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        11/10/2010
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          11/10/2010
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2010">
         2010
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/opensource">
         Opensource
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/objectoriented">
         Objectoriented
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/functional">
         Functional
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/static">
         Static
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/jvm">
         Jvm
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/gosu">
         Gosu
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-10" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-10" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/11135">
         Mirah - A Combination Of Ruby And Java
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="http://www.mirah.org/">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -916,71 +864,71 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        07/28/2010
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          07/28/2010
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/ruby">
         Ruby
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/java">
         Java
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2010">
         2010
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/objectoriented">
         Objectoriented
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/functional">
         Functional
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/static">
         Static
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/jvm">
         Jvm
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/mirah">
         Mirah
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-11" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-11" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/11422">
         Pharo Open Source Smalltalk - Home
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="http://www.pharo-project.org/home">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -989,63 +937,63 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        03/25/2010
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          03/25/2010
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2010">
         2010
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/ide">
         Ide
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/opensource">
         Opensource
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/development">
         Development
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/smalltalk">
         Smalltalk
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/seaside">
         Seaside
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-12" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-12" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/11428">
         Squeak Smalltalk
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="http://www.squeak.org/">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -1054,59 +1002,59 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        03/21/2010
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          03/21/2010
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2010">
         2010
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/opensource">
         Opensource
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/objectoriented">
         Objectoriented
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/static">
         Static
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/smalltalk">
         Smalltalk
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-13" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-13" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/11550">
         Tutorial - anic - Project Hosting on Google Code
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="http://code.google.com/p/anic/wiki/Tutorial">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -1115,59 +1063,59 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        01/18/2010
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          01/18/2010
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2010">
         2010
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/tutorial">
         Tutorial
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/opensource">
         Opensource
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/code">
         Code
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/anic">
         Anic
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-14" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-14" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/11978">
         Guile (News)
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="http://www.gnu.org/software/guile/">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -1176,63 +1124,63 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        06/22/2009
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          06/22/2009
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2009">
         2009
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/list">
         List
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/opensource">
         Opensource
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/plugin">
         Plugin
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/scheme">
         Scheme
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/gnu">
         Gnu
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-15" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-15" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/12080">
         Timber
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="http://timber-lang.org/">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -1241,67 +1189,67 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        05/20/2009
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          05/20/2009
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2009">
         2009
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/distributed">
         Distributed
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/functional">
         Functional
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/haskell">
         Haskell
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/concurrent">
         Concurrent
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/compiler">
         Compiler
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/timber">
         Timber
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-16" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-16" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/12123">
         Haskell Platform Download (Beta)
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="http://hackage.haskell.org/platform/">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -1310,55 +1258,55 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        05/06/2009
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          05/06/2009
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2009">
         2009
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/functional">
         Functional
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/haskell">
         Haskell
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/platform">
         Platform
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-17" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-17" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/12133">
         Clojure Tutorial For the Non-Lisp Programmer | Moxley Stratton
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="http://www.moxleystratton.com/article/clojure/for-non-lisp-programmers">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -1367,71 +1315,71 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        05/01/2009
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          05/01/2009
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/java">
         Java
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2009">
         2009
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/tutorial">
         Tutorial
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/objectoriented">
         Objectoriented
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/functional">
         Functional
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/static">
         Static
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/clojure">
         Clojure
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/jvm">
         Jvm
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-18" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-18" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/12175">
         The Nice programming language
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="http://nice.sourceforge.net/index.html">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -1440,67 +1388,67 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        04/09/2009
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          04/09/2009
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/java">
         Java
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2009">
         2009
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/objectoriented">
         Objectoriented
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/functional">
         Functional
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/static">
         Static
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/compiler">
         Compiler
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/nice">
         Nice
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-19" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-19" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/12285">
         Clojure » home
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="http://clojure.org/">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -1509,67 +1457,67 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        03/01/2009
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          03/01/2009
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/java">
         Java
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2009">
         2009
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/opensource">
         Opensource
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/objectoriented">
         Objectoriented
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/functional">
         Functional
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/lisp">
         Lisp
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/clojure">
         Clojure
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-20" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-20" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/12340">
         js-scheme - a Scheme interpreter written in JavaScript
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="http://www.eriksilkensen.com/projects/js-scheme/">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -1578,63 +1526,63 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        02/17/2009
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          02/17/2009
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2009">
         2009
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/javascript">
         Javascript
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/functional">
         Functional
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/lisp">
         Lisp
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/scheme">
         Scheme
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/dynamic">
         Dynamic
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-21" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-21" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/12370">
         Processing 1.0
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="http://www.processing.org/">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -1643,63 +1591,63 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        02/16/2009
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          02/16/2009
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/animation">
         Animation
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/art">
         Art
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2009">
         2009
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/graphics">
         Graphics
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/visualization">
         Visualization
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/processing">
         Processing
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-22" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-22" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/12577">
         http://www.latrobe.edu.au/philosophy/phimvt/joy/j05cmp.html
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="http://www.latrobe.edu.au/philosophy/phimvt/joy/j05cmp.html">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -1708,59 +1656,59 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        12/06/2008
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          12/06/2008
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2008">
         2008
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/math">
         Math
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/functional">
         Functional
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/research">
         Research
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/joy">
         Joy
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-23" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-23" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/12592">
         Design Patterns in Dynamic Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="http://norvig.com/design-patterns/ppframe.htm">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -1769,67 +1717,67 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        11/30/2008
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          11/30/2008
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/c">
         C
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2008">
         2008
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/functional">
         Functional
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/patterns">
         Patterns
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/lisp">
         Lisp
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/dynamic">
         Dynamic
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/dylan">
         Dylan
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-24" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-24" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/12679">
         xtc - eXTensible C
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="http://cs.nyu.edu/rgrimm/xtc/">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -1838,59 +1786,59 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        10/06/2008
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          10/06/2008
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/c">
         C
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2008">
         2008
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/research">
         Research
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/metaprogramming">
         Metaprogramming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/compiler">
         Compiler
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-25" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-25" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/12800">
         Factor programming language
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="http://factorcode.org/index.fhtml">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -1899,51 +1847,51 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        08/18/2008
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          08/18/2008
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2008">
         2008
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/opensource">
         Opensource
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/dynamic">
         Dynamic
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-26" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-26" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/12811">
         Fan Programming Language
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="http://fandev.org/">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -1952,47 +1900,47 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        08/13/2008
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          08/13/2008
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2008">
         2008
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/fan">
         Fan
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-27" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-27" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/12812">
         Teach Yourself Scheme in Fixnum Days
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="http://www.ccs.neu.edu/home/dorai/t-y-scheme/t-y-scheme.html">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -2001,67 +1949,67 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        08/12/2008
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          08/12/2008
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/reference">
         Reference
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/ebook">
         Ebook
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2008">
         2008
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/tutorial">
         Tutorial
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/books">
         Books
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/functional">
         Functional
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/scheme">
         Scheme
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-28" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-28" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/12870">
         SourceForge.net: OpenNLP
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="https://sourceforge.net/projects/opennlp/">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -2070,59 +2018,59 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        07/22/2008
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          07/22/2008
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/java">
         Java
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2008">
         2008
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/opensource">
         Opensource
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/semanticweb">
         Semanticweb
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/nlp">
         Nlp
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-29" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-29" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/12872">
         Mike Vanier: opinions
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="http://www.cs.caltech.edu/~mvanier/hacking/rants/scalable_computer_programming_languages.html">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -2131,63 +2079,63 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        07/22/2008
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          07/22/2008
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/design">
         Design
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/c">
         C
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/java">
         Java
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2008">
         2008
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/article">
         Article
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/lisp">
         Lisp
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-30" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-30" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/12900">
         Lisp in a Box
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="http://common-lisp.net/project/lispbox/">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -2196,63 +2144,63 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        07/11/2008
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          07/11/2008
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/education">
         Education
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2008">
         2008
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/ide">
         Ide
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/functional">
         Functional
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/software">
         Software
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/lisp">
         Lisp
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-31" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-31" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/12901">
         Lispbox
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="http://gigamonkeys.com/lispbox/">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -2261,63 +2209,63 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        07/11/2008
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          07/11/2008
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/education">
         Education
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2008">
         2008
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/ide">
         Ide
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/functional">
         Functional
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/software">
         Software
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/lisp">
         Lisp
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
-              <tr id="table-39753-row-32" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
+                <tr id="table-39980-row-32" class="even:bg-gray-50 hover:bg-gray-100 target:bg-green-100">
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/bookmarks/13758">
         SELLrationale.pdf (application/pdf Object)
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="http://public.research.att.com/~bs/SELLrationale.pdf">
         <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -2326,52 +2274,52 @@
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                        04/20/2006
-                  </td>
-                  <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
-                    
-                      <!-- BEGIN app/components/items_center.rb
+<!-- END app/components/items_center.rb -->                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                          04/20/2006
+                    </td>
+                    <td class="relative py-4 pr-3 pl-4 text-sm sm:pl-6">
+                      
+                        <!-- BEGIN app/components/items_center.rb
 -->    <div class=" flex gap-2 items-center ">
       
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/programming">
         Programming
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/library">
         Library
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/article">
         Article
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/languages">
         Languages
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/pdf">
         Pdf
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/dsl">
         Dsl
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/bjarnestroustrup">
         Bjarnestroustrup
     </a><!-- END app/components/link.rb -->
-                            <!-- BEGIN app/components/link.rb
+                              <!-- BEGIN app/components/link.rb
 -->    <a href="/tags/2006">
         2006
     </a><!-- END app/components/link.rb -->
 
     </div>
-<!-- END app/components/items_center.rb -->                  </td>
-              </tr>
+<!-- END app/components/items_center.rb -->                    </td>
+                </tr>
           </tbody>
         </table>
       </div>
@@ -2416,9 +2364,6 @@
             &copy; 2026 Jeremy Day. All rights reserved.
           </p>
 
-            <p class="mt-8 text-center text-sm/6 text-gray-600 md:order-1 md:mt-0">
-              Published on November 8, 2026.
-            </p>
         </div>
       </div>
     </footer>

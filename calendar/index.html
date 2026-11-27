@@ -60,6 +60,13 @@
                 <ul role="list" class="-mx-2 space-y-1">
                     <!-- BEGIN app/components/sidebar_item.rb
 -->      <li>
+        <div class="flex items-center py-2">
+          <div aria-hidden="true" class="w-full border-t border-gray-600"></div>
+        </div>
+      </li>
+<!-- END app/components/sidebar_item.rb -->
+                    <!-- BEGIN app/components/sidebar_item.rb
+-->      <li>
         <a href="/guides" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
           <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -111,7 +118,7 @@
 <!-- END app/components/sidebar_item.rb -->
                     <!-- BEGIN app/components/sidebar_item.rb
 -->      <li>
-        <a href="/locations" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
+        <a href="/locations/all" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
           <!-- BEGIN app/components/icon.rb
 -->    <div >
       <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--!Font Awesome Free v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M560.02 32c-1.96 0-3.98.37-5.96 1.16L384.01 96H384L212 35.28A64.252 64.252 0 0 0 191.76 32c-6.69 0-13.37 1.05-19.81 3.14L20.12 87.95A32.006 32.006 0 0 0 0 117.66v346.32C0 473.17 7.53 480 15.99 480c1.96 0 3.97-.37 5.96-1.16L192 416l172 60.71a63.98 63.98 0 0 0 40.05.15l151.83-52.81A31.996 31.996 0 0 0 576 394.34V48.02c0-9.19-7.53-16.02-15.98-16.02zM224 90.42l128 45.19v285.97l-128-45.19V90.42zM48 418.05V129.07l128-44.53v286.2l-.64.23L48 418.05zm480-35.13l-128 44.53V141.26l.64-.24L528 93.95v288.97z"/></svg>
@@ -136,39 +143,6 @@
         <div class="flex items-center py-2">
           <div aria-hidden="true" class="w-full border-t border-gray-600"></div>
         </div>
-      </li>
-<!-- END app/components/sidebar_item.rb -->
-                    <!-- BEGIN app/components/sidebar_item.rb
--->      <li>
-        <a href="/bookmarks" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
-          <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M336 0H48C21.49 0 0 21.49 0 48v464l192-112 192 112V48c0-26.51-21.49-48-48-48zm16 456.287l-160-93.333-160 93.333V48c0-8.822 7.178-16 16-16h288c8.822 0 16 7.178 16 16v408.287z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-          Bookmarks
-        </a>
-      </li>
-<!-- END app/components/sidebar_item.rb -->
-                    <!-- BEGIN app/components/sidebar_item.rb
--->      <li>
-        <a href="/books" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
-          <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M575.11 443.25L461.51 19.06C458.2 6.7 445.61-3.18 430.15.96L414.7 5.1c-6.18 1.66-11.53 6.4-16.06 14.24-14.03 6.94-52.3 17.21-68 18.22-7.84-4.53-14.85-5.96-21.03-4.3l-15.46 4.14c-2.42.65-4.2 1.95-6.15 3.08V32c0-17.67-14.33-32-32-32h-64c-17.67 0-32 14.33-32 32v64h128l101.66 396.94c3.31 12.36 15.9 22.24 31.36 18.1l15.45-4.14c6.18-1.66 11.53-6.4 16.06-14.24 13.91-6.88 52.18-17.2 68-18.22 7.84 4.53 14.85 5.96 21.03 4.3l15.46-4.14c15.45-4.14 21.41-18.99 18.09-31.35zm-134.4-7.06L348.64 92.37l61.82-16.56 92.07 343.82-61.82 16.56zM0 384h128V128H0v256zM96 0H32C14.33 0 0 14.33 0 32v64h128V32c0-17.67-14.33-32-32-32zM0 480c0 17.67 14.33 32 32 32h64c17.67 0 32-14.33 32-32v-64H0v64zm160-96h128V128H160v256zm0 96c0 17.67 14.33 32 32 32h64c17.67 0 32-14.33 32-32v-64H160v64z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-          Books
-        </a>
-      </li>
-<!-- END app/components/sidebar_item.rb -->
-                    <!-- BEGIN app/components/sidebar_item.rb
--->      <li>
-        <a href="/authors" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
-          <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M240 208a64 64 0 1 0-64-64 64 64 0 0 0 64 64zm208 176V16a16 16 0 0 0-16-16H80A80 80 0 0 0 0 80v352a80 80 0 0 0 80 80h352a16 16 0 0 0 16-16v-16a16 16 0 0 0-12.9-15.7c-4.2-13-4.2-51.6 0-64.6A16 16 0 0 0 448 384zm-54 80H80a32 32 0 0 1 0-64h314c-2.7 17.3-2.7 46.7 0 64zm6-112H80a79.37 79.37 0 0 0-32 6.7V80a32 32 0 0 1 32-32h320zm-256-32h192a16 16 0 0 0 16-16v-22.4c0-31.81-30.09-57.6-67.2-57.6h-4.95a103.25 103.25 0 0 1-79.7 0h-5c-37.11 0-67.2 25.79-67.2 57.6V304A16 16 0 0 0 144 320z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-          Authors
-        </a>
       </li>
 <!-- END app/components/sidebar_item.rb -->
                 </ul>
@@ -195,6 +169,13 @@
           <ul role="list" class="-mx-2 space-y-1">
               <!-- BEGIN app/components/sidebar_item.rb
 -->      <li>
+        <div class="flex items-center py-2">
+          <div aria-hidden="true" class="w-full border-t border-gray-600"></div>
+        </div>
+      </li>
+<!-- END app/components/sidebar_item.rb -->
+              <!-- BEGIN app/components/sidebar_item.rb
+-->      <li>
         <a href="/guides" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
           <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -246,7 +227,7 @@
 <!-- END app/components/sidebar_item.rb -->
               <!-- BEGIN app/components/sidebar_item.rb
 -->      <li>
-        <a href="/locations" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
+        <a href="/locations/all" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
           <!-- BEGIN app/components/icon.rb
 -->    <div >
       <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--!Font Awesome Free v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M560.02 32c-1.96 0-3.98.37-5.96 1.16L384.01 96H384L212 35.28A64.252 64.252 0 0 0 191.76 32c-6.69 0-13.37 1.05-19.81 3.14L20.12 87.95A32.006 32.006 0 0 0 0 117.66v346.32C0 473.17 7.53 480 15.99 480c1.96 0 3.97-.37 5.96-1.16L192 416l172 60.71a63.98 63.98 0 0 0 40.05.15l151.83-52.81A31.996 31.996 0 0 0 576 394.34V48.02c0-9.19-7.53-16.02-15.98-16.02zM224 90.42l128 45.19v285.97l-128-45.19V90.42zM48 418.05V129.07l128-44.53v286.2l-.64.23L48 418.05zm480-35.13l-128 44.53V141.26l.64-.24L528 93.95v288.97z"/></svg>
@@ -271,39 +252,6 @@
         <div class="flex items-center py-2">
           <div aria-hidden="true" class="w-full border-t border-gray-600"></div>
         </div>
-      </li>
-<!-- END app/components/sidebar_item.rb -->
-              <!-- BEGIN app/components/sidebar_item.rb
--->      <li>
-        <a href="/bookmarks" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
-          <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M336 0H48C21.49 0 0 21.49 0 48v464l192-112 192 112V48c0-26.51-21.49-48-48-48zm16 456.287l-160-93.333-160 93.333V48c0-8.822 7.178-16 16-16h288c8.822 0 16 7.178 16 16v408.287z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-          Bookmarks
-        </a>
-      </li>
-<!-- END app/components/sidebar_item.rb -->
-              <!-- BEGIN app/components/sidebar_item.rb
--->      <li>
-        <a href="/books" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
-          <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M575.11 443.25L461.51 19.06C458.2 6.7 445.61-3.18 430.15.96L414.7 5.1c-6.18 1.66-11.53 6.4-16.06 14.24-14.03 6.94-52.3 17.21-68 18.22-7.84-4.53-14.85-5.96-21.03-4.3l-15.46 4.14c-2.42.65-4.2 1.95-6.15 3.08V32c0-17.67-14.33-32-32-32h-64c-17.67 0-32 14.33-32 32v64h128l101.66 396.94c3.31 12.36 15.9 22.24 31.36 18.1l15.45-4.14c6.18-1.66 11.53-6.4 16.06-14.24 13.91-6.88 52.18-17.2 68-18.22 7.84 4.53 14.85 5.96 21.03 4.3l15.46-4.14c15.45-4.14 21.41-18.99 18.09-31.35zm-134.4-7.06L348.64 92.37l61.82-16.56 92.07 343.82-61.82 16.56zM0 384h128V128H0v256zM96 0H32C14.33 0 0 14.33 0 32v64h128V32c0-17.67-14.33-32-32-32zM0 480c0 17.67 14.33 32 32 32h64c17.67 0 32-14.33 32-32v-64H0v64zm160-96h128V128H160v256zm0 96c0 17.67 14.33 32 32 32h64c17.67 0 32-14.33 32-32v-64H160v64z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-          Books
-        </a>
-      </li>
-<!-- END app/components/sidebar_item.rb -->
-              <!-- BEGIN app/components/sidebar_item.rb
--->      <li>
-        <a href="/authors" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
-          <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M240 208a64 64 0 1 0-64-64 64 64 0 0 0 64 64zm208 176V16a16 16 0 0 0-16-16H80A80 80 0 0 0 0 80v352a80 80 0 0 0 80 80h352a16 16 0 0 0 16-16v-16a16 16 0 0 0-12.9-15.7c-4.2-13-4.2-51.6 0-64.6A16 16 0 0 0 448 384zm-54 80H80a32 32 0 0 1 0-64h314c-2.7 17.3-2.7 46.7 0 64zm6-112H80a79.37 79.37 0 0 0-32 6.7V80a32 32 0 0 1 32-32h320zm-256-32h192a16 16 0 0 0 16-16v-22.4c0-31.81-30.09-57.6-67.2-57.6h-4.95a103.25 103.25 0 0 1-79.7 0h-5c-37.11 0-67.2 25.79-67.2 57.6V304A16 16 0 0 0 144 320z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-          Authors
-        </a>
       </li>
 <!-- END app/components/sidebar_item.rb -->
           </ul>
@@ -411,7 +359,7 @@
           All
         </a>
         <a href="/calendar/all" class="relative -ml-px inline-flex items-center rounded-r-md bg-white px-3 py-2 text-sm font-semibold text-gray-900 ring-1 ring-gray-300 ring-inset hover:bg-gray-50 focus:z-10">
-          235
+          261
         </a>
     </span>
 <!-- END app/components/split_button.rb -->
@@ -421,7 +369,7 @@
           Future
         </a>
         <a href="/calendar/future" class="relative -ml-px inline-flex items-center rounded-r-md bg-white px-3 py-2 text-sm font-semibold text-gray-900 ring-1 ring-gray-300 ring-inset hover:bg-gray-50 focus:z-10">
-          46
+          71
         </a>
     </span>
 <!-- END app/components/split_button.rb -->
@@ -441,7 +389,7 @@
           Ran
         </a>
         <a href="/calendar/ran" class="relative -ml-px inline-flex items-center rounded-r-md bg-white px-3 py-2 text-sm font-semibold text-gray-900 ring-1 ring-gray-300 ring-inset hover:bg-gray-50 focus:z-10">
-          84
+          85
         </a>
     </span>
 <!-- END app/components/split_button.rb -->
@@ -451,7 +399,7 @@
           Running
         </a>
         <a href="/calendar/running" class="relative -ml-px inline-flex items-center rounded-r-md bg-white px-3 py-2 text-sm font-semibold text-gray-900 ring-1 ring-gray-300 ring-inset hover:bg-gray-50 focus:z-10">
-          1
+          0
         </a>
     </span>
 <!-- END app/components/split_button.rb -->
@@ -461,7 +409,7 @@
           Maybe or Running
         </a>
         <a href="/calendar/maybe_or_running" class="relative -ml-px inline-flex items-center rounded-r-md bg-white px-3 py-2 text-sm font-semibold text-gray-900 ring-1 ring-gray-300 ring-inset hover:bg-gray-50 focus:z-10">
-          1
+          0
         </a>
     </span>
 <!-- END app/components/split_button.rb -->
@@ -479,7 +427,7 @@
           All Books
         </a>
         <a href="/calendar/books" class="relative -ml-px inline-flex items-center rounded-r-md bg-white px-3 py-2 text-sm font-semibold text-gray-900 ring-1 ring-gray-300 ring-inset hover:bg-gray-50 focus:z-10">
-          426
+          428
         </a>
     </span>
 <!-- END app/components/split_button.rb -->
@@ -489,7 +437,7 @@
           Recent Books
         </a>
         <a href="/calendar/recent_books" class="relative -ml-px inline-flex items-center rounded-r-md bg-white px-3 py-2 text-sm font-semibold text-gray-900 ring-1 ring-gray-300 ring-inset hover:bg-gray-50 focus:z-10">
-          55
+          57
         </a>
     </span>
 <!-- END app/components/split_button.rb -->
@@ -509,7 +457,7 @@
           Runs
         </a>
         <a href="/calendar/runs" class="relative -ml-px inline-flex items-center rounded-r-md bg-white px-3 py-2 text-sm font-semibold text-gray-900 ring-1 ring-gray-300 ring-inset hover:bg-gray-50 focus:z-10">
-          471
+          494
         </a>
     </span>
 <!-- END app/components/split_button.rb -->
@@ -519,7 +467,7 @@
           Walks
         </a>
         <a href="/calendar/walks" class="relative -ml-px inline-flex items-center rounded-r-md bg-white px-3 py-2 text-sm font-semibold text-gray-900 ring-1 ring-gray-300 ring-inset hover:bg-gray-50 focus:z-10">
-          213
+          222
         </a>
     </span>
 <!-- END app/components/split_button.rb -->
@@ -21515,14 +21463,14 @@
               </li>
               <li>
                 <!-- BEGIN app/components/calendar_event.rb
--->    <a href="/calendar_races/54" class="group flex ">
-      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Pikes Peak Ultra 50k 2026</p>
+-->    <a href="/calendar_races/32" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Grand Mesa Ultras 55k 2026</p>
     </a><!-- END app/components/calendar_event.rb -->
               </li>
               <li>
                 <!-- BEGIN app/components/calendar_event.rb
--->    <a href="/calendar_races/32" class="group flex ">
-      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Grand Mesa Ultras 55k 2026</p>
+-->    <a href="/calendar_races/54" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Pikes Peak Ultra 50k 2026</p>
     </a><!-- END app/components/calendar_event.rb -->
               </li>
               <li>
@@ -22998,13 +22946,13 @@
           <ol class="mt-2">
               <li>
                 <!-- BEGIN app/components/calendar_event.rb
--->    <a href="/calendar_races/223" class="group flex ">
+-->    <a href="/calendar_races/78" class="group flex ">
       <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Sawmill Trail Runs 50k 2026</p>
     </a><!-- END app/components/calendar_event.rb -->
               </li>
               <li>
                 <!-- BEGIN app/components/calendar_event.rb
--->    <a href="/calendar_races/78" class="group flex ">
+-->    <a href="/calendar_races/223" class="group flex ">
       <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Sawmill Trail Runs 50k 2026</p>
     </a><!-- END app/components/calendar_event.rb -->
               </li>
@@ -23100,13 +23048,13 @@
           <ol class="mt-2">
               <li>
                 <!-- BEGIN app/components/calendar_event.rb
--->    <a href="/calendar_races/223" class="group flex ">
+-->    <a href="/calendar_races/78" class="group flex ">
       <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Sawmill Trail Runs 50k 2026</p>
     </a><!-- END app/components/calendar_event.rb -->
               </li>
               <li>
                 <!-- BEGIN app/components/calendar_event.rb
--->    <a href="/calendar_races/78" class="group flex ">
+-->    <a href="/calendar_races/223" class="group flex ">
       <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Sawmill Trail Runs 50k 2026</p>
     </a><!-- END app/components/calendar_event.rb -->
               </li>
@@ -23267,6 +23215,274 @@
       <header class="flex items-center justify-between border-b border-gray-200 px-6 py-4 lg:flex-none">
         <!-- Month and Year -->
         <h1 class="text-base font-semibold text-gray-900">
+          <time datetime="2027-03">March 2027</time>
+        </h1>
+
+        <!-- Calendar Controls -->
+        <div class="flex items-center">
+        </div>
+      </header>
+
+      <div class="shadow-sm ring-1 ring-black/5 lg:flex lg:flex-auto lg:flex-col">
+        <!-- Day Column Headers -->
+        <div class="grid grid-cols-7 gap-px border-b border-gray-300 bg-gray-200 text-center text-xs/6 font-semibold text-gray-700 lg:flex-none">
+          <div class="flex justify-center bg-white py-2">
+            <span>M</span>
+            <span class="sr-only sm:not-sr-only">on</span>
+          </div>
+          <div class="flex justify-center bg-white py-2">
+            <span>T</span>
+            <span class="sr-only sm:not-sr-only">ue</span>
+          </div>
+          <div class="flex justify-center bg-white py-2">
+            <span>W</span>
+            <span class="sr-only sm:not-sr-only">ed</span>
+          </div>
+          <div class="flex justify-center bg-white py-2">
+            <span>T</span>
+            <span class="sr-only sm:not-sr-only">hu</span>
+          </div>
+          <div class="flex justify-center bg-white py-2">
+            <span>F</span>
+            <span class="sr-only sm:not-sr-only">ri</span>
+          </div>
+          <div class="flex justify-center bg-white py-2">
+            <span>S</span>
+            <span class="sr-only sm:not-sr-only">at</span>
+          </div>
+          <div class="flex justify-center bg-white py-2">
+            <span>S</span>
+            <span class="sr-only sm:not-sr-only">un</span>
+          </div>
+        </div>
+
+        <!-- Calendar Days -->
+        <div class="flex bg-gray-200 text-xs/6 text-gray-700 lg:flex-auto">
+          <div class="hidden w-full lg:grid lg:grid-cols-7 lg:grid-rows-5 lg:gap-px">
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-01" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">1</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-02" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">2</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-03" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">3</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-04" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">4</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-05" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">5</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-06" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">6</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-07" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">7</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-08" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">8</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-09" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">9</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-10" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">10</time>
+          <ol class="mt-2">
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/242" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Appalachian 200 Miler 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/243" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Appalachian 100 Miler 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+          </ol>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-11" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">11</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-12" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">12</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-13" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">13</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-14" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">14</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-15" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">15</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-16" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">16</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-17" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">17</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-18" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">18</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-19" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">19</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-20" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">20</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-21" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">21</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-22" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">22</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-23" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">23</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-24" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">24</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-25" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">25</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-26" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">26</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-27" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">27</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-28" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">28</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-29" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">29</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-30" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">30</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-03-31" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">31</time>
+      </div>
+    <!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-04-01" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">1</time>
+      </div>
+<!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-04-02" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">2</time>
+      </div>
+<!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-04-03" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">3</time>
+          <ol class="mt-2">
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/244" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Leatherwood Marathons 100 Miler 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/245" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Leatherwood Marathons 100k 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/246" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Leatherwood Marathons 50 Miler 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/247" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Leatherwood Marathons 50k 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+          </ol>
+      </div>
+<!-- END app/components/calendar_day.rb -->
+              <!-- BEGIN app/components/calendar_day.rb
+-->      <div class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
+        <time datetime="2027-04-04" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">4</time>
+      </div>
+<!-- END app/components/calendar_day.rb -->
+          </div>
+        </div>
+      </div>
+    </div><!-- END app/components/calendar.rb -->
+        <!-- BEGIN app/components/calendar.rb
+-->    <div class="lg:flex lg:h-full lg:flex-col">
+      <header class="flex items-center justify-between border-b border-gray-200 px-6 py-4 lg:flex-none">
+        <!-- Month and Year -->
+        <h1 class="text-base font-semibold text-gray-900">
           <time datetime="2027-04">April 2027</time>
         </h1>
 
@@ -23339,6 +23555,32 @@
               <!-- BEGIN app/components/calendar_day.rb
 -->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
         <time datetime="2027-04-03" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">3</time>
+          <ol class="mt-2">
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/244" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Leatherwood Marathons 100 Miler 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/245" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Leatherwood Marathons 100k 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/246" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Leatherwood Marathons 50 Miler 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/247" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Leatherwood Marathons 50k 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+          </ol>
       </div>
     <!-- END app/components/calendar_day.rb -->
               <!-- BEGIN app/components/calendar_day.rb
@@ -23447,6 +23689,18 @@
           <ol class="mt-2">
               <li>
                 <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/248" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Feral Mountain 100 Miler 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/249" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Feral Mountain 50 Miler 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
 -->    <a href="/calendar_races/209" class="group flex ">
       <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Royal Gorge Groove 50k 2027</p>
     </a><!-- END app/components/calendar_event.rb -->
@@ -23482,6 +23736,32 @@
               <!-- BEGIN app/components/calendar_day.rb
 -->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
         <time datetime="2027-04-30" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">30</time>
+          <ol class="mt-2">
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/251" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Coyote Two Moon 100 Miler 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/252" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Coyote Two Moon 100k 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/253" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Coyote Two Moon 55 Miler 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/254" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Coyote Two Moon 55k 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+          </ol>
       </div>
     <!-- END app/components/calendar_day.rb -->
               <!-- BEGIN app/components/calendar_day.rb
@@ -23570,6 +23850,32 @@
               <!-- BEGIN app/components/calendar_day.rb
 -->      <div class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
         <time datetime="2027-04-30" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">30</time>
+          <ol class="mt-2">
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/251" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Coyote Two Moon 100 Miler 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/252" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Coyote Two Moon 100k 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/253" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Coyote Two Moon 55 Miler 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/254" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Coyote Two Moon 55k 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+          </ol>
       </div>
 <!-- END app/components/calendar_day.rb -->
               <!-- BEGIN app/components/calendar_day.rb
@@ -23605,6 +23911,14 @@
               <!-- BEGIN app/components/calendar_day.rb
 -->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
         <time datetime="2027-05-07" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">7</time>
+          <ol class="mt-2">
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/250" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Hellbender 100 Miler 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+          </ol>
       </div>
     <!-- END app/components/calendar_day.rb -->
               <!-- BEGIN app/components/calendar_day.rb
@@ -23793,6 +24107,24 @@
           <ol class="mt-2">
               <li>
                 <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/255" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Scout Mountain 100 Miler 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/256" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Scout Mountain 50 Miler 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/257" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Scout Mountain 50k 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
 -->    <a href="/calendar_races/212" class="group flex ">
       <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Barr Lake Trail Race 50k 2027</p>
     </a><!-- END app/components/calendar_event.rb -->
@@ -23887,6 +24219,24 @@
 -->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
         <time datetime="2027-06-05" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">5</time>
           <ol class="mt-2">
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/255" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Scout Mountain 100 Miler 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/256" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Scout Mountain 50 Miler 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/257" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Scout Mountain 50k 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
               <li>
                 <!-- BEGIN app/components/calendar_event.rb
 -->    <a href="/calendar_races/212" class="group flex ">
@@ -24189,6 +24539,12 @@
               </li>
               <li>
                 <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/258" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Brink 100 Miler 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
 -->    <a href="/calendar_races/225" class="group flex ">
       <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Silverheels 100k 2027</p>
     </a><!-- END app/components/calendar_event.rb -->
@@ -24208,8 +24564,8 @@
           <ol class="mt-2">
               <li>
                 <!-- BEGIN app/components/calendar_event.rb
--->    <a href="/calendar_races/202" class="group flex ">
-      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Devil&#39;s Gulch 100 Miler 2027</p>
+-->    <a href="/calendar_races/259" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">SOB 100k 2027</p>
     </a><!-- END app/components/calendar_event.rb -->
               </li>
               <li>
@@ -24220,8 +24576,20 @@
               </li>
               <li>
                 <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/202" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Devil&#39;s Gulch 100 Miler 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
 -->    <a href="/calendar_races/227" class="group flex ">
       <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Silverheels 60k 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/260" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">SOB 50k 2027</p>
     </a><!-- END app/components/calendar_event.rb -->
               </li>
           </ol>
@@ -24318,8 +24686,20 @@
               </li>
               <li>
                 <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/261" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Standhope 100 Miler 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
 -->    <a href="/calendar_races/203" class="group flex ">
       <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Creede 50 Miler 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/262" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Standhope 60k 2027</p>
     </a><!-- END app/components/calendar_event.rb -->
               </li>
           </ol>
@@ -24353,6 +24733,14 @@
               <!-- BEGIN app/components/calendar_day.rb
 -->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
         <time datetime="2027-07-30" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">30</time>
+          <ol class="mt-2">
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/263" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Crazy Mountain 100 Miler 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+          </ol>
       </div>
     <!-- END app/components/calendar_day.rb -->
               <!-- BEGIN app/components/calendar_day.rb
@@ -24455,6 +24843,14 @@
               <!-- BEGIN app/components/calendar_day.rb
 -->      <div class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
         <time datetime="2027-07-30" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">30</time>
+          <ol class="mt-2">
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/263" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Crazy Mountain 100 Miler 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+          </ol>
       </div>
 <!-- END app/components/calendar_day.rb -->
               <!-- BEGIN app/components/calendar_day.rb
@@ -24700,6 +25096,14 @@
               <!-- BEGIN app/components/calendar_day.rb
 -->      <div class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
         <time datetime="2027-09-03" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">3</time>
+          <ol class="mt-2">
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/264" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Dark Divide 100 Miler 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+          </ol>
       </div>
 <!-- END app/components/calendar_day.rb -->
               <!-- BEGIN app/components/calendar_day.rb
@@ -24788,6 +25192,14 @@
               <!-- BEGIN app/components/calendar_day.rb
 -->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
         <time datetime="2027-09-03" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">3</time>
+          <ol class="mt-2">
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/264" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">Dark Divide 100 Miler 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+          </ol>
       </div>
     <!-- END app/components/calendar_day.rb -->
               <!-- BEGIN app/components/calendar_day.rb
@@ -24962,11 +25374,33 @@
               <!-- BEGIN app/components/calendar_day.rb
 -->      <div class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
         <time datetime="2027-10-01" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">1</time>
+          <ol class="mt-2">
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/265" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">DC Peaks 100 Miler 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+          </ol>
       </div>
 <!-- END app/components/calendar_day.rb -->
               <!-- BEGIN app/components/calendar_day.rb
 -->      <div class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
         <time datetime="2027-10-02" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">2</time>
+          <ol class="mt-2">
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/266" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">DC Peaks 50 Miler 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/267" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">DC Peaks 55k 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+          </ol>
       </div>
 <!-- END app/components/calendar_day.rb -->
               <!-- BEGIN app/components/calendar_day.rb
@@ -25070,11 +25504,33 @@
               <!-- BEGIN app/components/calendar_day.rb
 -->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
         <time datetime="2027-10-01" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">1</time>
+          <ol class="mt-2">
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/265" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">DC Peaks 100 Miler 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+          </ol>
       </div>
     <!-- END app/components/calendar_day.rb -->
               <!-- BEGIN app/components/calendar_day.rb
 -->      <div data-is-current-month class="group relative bg-gray-50 px-3 py-2 text-gray-500 data-is-current-month:bg-white">
         <time datetime="2027-10-02" class="relative group-not-data-is-current-month:opacity-75 in-data-is-today:flex in-data-is-today:size-6 in-data-is-today:items-center in-data-is-today:justify-center in-data-is-today:rounded-full in-data-is-today:bg-indigo-600 in-data-is-today:font-semibold in-data-is-today:text-white">2</time>
+          <ol class="mt-2">
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/266" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">DC Peaks 50 Miler 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+              <li>
+                <!-- BEGIN app/components/calendar_event.rb
+-->    <a href="/calendar_races/267" class="group flex ">
+      <p class="flex-auto truncate font-medium text-gray-900 group-hover:text-indigo-600">DC Peaks 55k 2027</p>
+    </a><!-- END app/components/calendar_event.rb -->
+              </li>
+          </ol>
       </div>
     <!-- END app/components/calendar_day.rb -->
               <!-- BEGIN app/components/calendar_day.rb
@@ -25294,9 +25750,6 @@
             &copy; 2026 Jeremy Day. All rights reserved.
           </p>
 
-            <p class="mt-8 text-center text-sm/6 text-gray-600 md:order-1 md:mt-0">
-              Published on November 8, 2026.
-            </p>
         </div>
       </div>
     </footer>

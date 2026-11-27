@@ -60,6 +60,13 @@
                 <ul role="list" class="-mx-2 space-y-1">
                     <!-- BEGIN app/components/sidebar_item.rb
 -->      <li>
+        <div class="flex items-center py-2">
+          <div aria-hidden="true" class="w-full border-t border-gray-600"></div>
+        </div>
+      </li>
+<!-- END app/components/sidebar_item.rb -->
+                    <!-- BEGIN app/components/sidebar_item.rb
+-->      <li>
         <a href="/guides" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
           <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -111,7 +118,7 @@
 <!-- END app/components/sidebar_item.rb -->
                     <!-- BEGIN app/components/sidebar_item.rb
 -->      <li>
-        <a href="/locations" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
+        <a href="/locations/all" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
           <!-- BEGIN app/components/icon.rb
 -->    <div >
       <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--!Font Awesome Free v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M560.02 32c-1.96 0-3.98.37-5.96 1.16L384.01 96H384L212 35.28A64.252 64.252 0 0 0 191.76 32c-6.69 0-13.37 1.05-19.81 3.14L20.12 87.95A32.006 32.006 0 0 0 0 117.66v346.32C0 473.17 7.53 480 15.99 480c1.96 0 3.97-.37 5.96-1.16L192 416l172 60.71a63.98 63.98 0 0 0 40.05.15l151.83-52.81A31.996 31.996 0 0 0 576 394.34V48.02c0-9.19-7.53-16.02-15.98-16.02zM224 90.42l128 45.19v285.97l-128-45.19V90.42zM48 418.05V129.07l128-44.53v286.2l-.64.23L48 418.05zm480-35.13l-128 44.53V141.26l.64-.24L528 93.95v288.97z"/></svg>
@@ -136,39 +143,6 @@
         <div class="flex items-center py-2">
           <div aria-hidden="true" class="w-full border-t border-gray-600"></div>
         </div>
-      </li>
-<!-- END app/components/sidebar_item.rb -->
-                    <!-- BEGIN app/components/sidebar_item.rb
--->      <li>
-        <a href="/bookmarks" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
-          <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M336 0H48C21.49 0 0 21.49 0 48v464l192-112 192 112V48c0-26.51-21.49-48-48-48zm16 456.287l-160-93.333-160 93.333V48c0-8.822 7.178-16 16-16h288c8.822 0 16 7.178 16 16v408.287z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-          Bookmarks
-        </a>
-      </li>
-<!-- END app/components/sidebar_item.rb -->
-                    <!-- BEGIN app/components/sidebar_item.rb
--->      <li>
-        <a href="/books" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
-          <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M575.11 443.25L461.51 19.06C458.2 6.7 445.61-3.18 430.15.96L414.7 5.1c-6.18 1.66-11.53 6.4-16.06 14.24-14.03 6.94-52.3 17.21-68 18.22-7.84-4.53-14.85-5.96-21.03-4.3l-15.46 4.14c-2.42.65-4.2 1.95-6.15 3.08V32c0-17.67-14.33-32-32-32h-64c-17.67 0-32 14.33-32 32v64h128l101.66 396.94c3.31 12.36 15.9 22.24 31.36 18.1l15.45-4.14c6.18-1.66 11.53-6.4 16.06-14.24 13.91-6.88 52.18-17.2 68-18.22 7.84 4.53 14.85 5.96 21.03 4.3l15.46-4.14c15.45-4.14 21.41-18.99 18.09-31.35zm-134.4-7.06L348.64 92.37l61.82-16.56 92.07 343.82-61.82 16.56zM0 384h128V128H0v256zM96 0H32C14.33 0 0 14.33 0 32v64h128V32c0-17.67-14.33-32-32-32zM0 480c0 17.67 14.33 32 32 32h64c17.67 0 32-14.33 32-32v-64H0v64zm160-96h128V128H160v256zm0 96c0 17.67 14.33 32 32 32h64c17.67 0 32-14.33 32-32v-64H160v64z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-          Books
-        </a>
-      </li>
-<!-- END app/components/sidebar_item.rb -->
-                    <!-- BEGIN app/components/sidebar_item.rb
--->      <li>
-        <a href="/authors" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
-          <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M240 208a64 64 0 1 0-64-64 64 64 0 0 0 64 64zm208 176V16a16 16 0 0 0-16-16H80A80 80 0 0 0 0 80v352a80 80 0 0 0 80 80h352a16 16 0 0 0 16-16v-16a16 16 0 0 0-12.9-15.7c-4.2-13-4.2-51.6 0-64.6A16 16 0 0 0 448 384zm-54 80H80a32 32 0 0 1 0-64h314c-2.7 17.3-2.7 46.7 0 64zm6-112H80a79.37 79.37 0 0 0-32 6.7V80a32 32 0 0 1 32-32h320zm-256-32h192a16 16 0 0 0 16-16v-22.4c0-31.81-30.09-57.6-67.2-57.6h-4.95a103.25 103.25 0 0 1-79.7 0h-5c-37.11 0-67.2 25.79-67.2 57.6V304A16 16 0 0 0 144 320z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-          Authors
-        </a>
       </li>
 <!-- END app/components/sidebar_item.rb -->
                 </ul>
@@ -195,6 +169,13 @@
           <ul role="list" class="-mx-2 space-y-1">
               <!-- BEGIN app/components/sidebar_item.rb
 -->      <li>
+        <div class="flex items-center py-2">
+          <div aria-hidden="true" class="w-full border-t border-gray-600"></div>
+        </div>
+      </li>
+<!-- END app/components/sidebar_item.rb -->
+              <!-- BEGIN app/components/sidebar_item.rb
+-->      <li>
         <a href="/guides" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
           <!-- BEGIN app/components/icon.rb
 -->    <div >
@@ -246,7 +227,7 @@
 <!-- END app/components/sidebar_item.rb -->
               <!-- BEGIN app/components/sidebar_item.rb
 -->      <li>
-        <a href="/locations" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
+        <a href="/locations/all" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
           <!-- BEGIN app/components/icon.rb
 -->    <div >
       <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--!Font Awesome Free v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M560.02 32c-1.96 0-3.98.37-5.96 1.16L384.01 96H384L212 35.28A64.252 64.252 0 0 0 191.76 32c-6.69 0-13.37 1.05-19.81 3.14L20.12 87.95A32.006 32.006 0 0 0 0 117.66v346.32C0 473.17 7.53 480 15.99 480c1.96 0 3.97-.37 5.96-1.16L192 416l172 60.71a63.98 63.98 0 0 0 40.05.15l151.83-52.81A31.996 31.996 0 0 0 576 394.34V48.02c0-9.19-7.53-16.02-15.98-16.02zM224 90.42l128 45.19v285.97l-128-45.19V90.42zM48 418.05V129.07l128-44.53v286.2l-.64.23L48 418.05zm480-35.13l-128 44.53V141.26l.64-.24L528 93.95v288.97z"/></svg>
@@ -271,39 +252,6 @@
         <div class="flex items-center py-2">
           <div aria-hidden="true" class="w-full border-t border-gray-600"></div>
         </div>
-      </li>
-<!-- END app/components/sidebar_item.rb -->
-              <!-- BEGIN app/components/sidebar_item.rb
--->      <li>
-        <a href="/bookmarks" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
-          <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M336 0H48C21.49 0 0 21.49 0 48v464l192-112 192 112V48c0-26.51-21.49-48-48-48zm16 456.287l-160-93.333-160 93.333V48c0-8.822 7.178-16 16-16h288c8.822 0 16 7.178 16 16v408.287z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-          Bookmarks
-        </a>
-      </li>
-<!-- END app/components/sidebar_item.rb -->
-              <!-- BEGIN app/components/sidebar_item.rb
--->      <li>
-        <a href="/books" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
-          <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M575.11 443.25L461.51 19.06C458.2 6.7 445.61-3.18 430.15.96L414.7 5.1c-6.18 1.66-11.53 6.4-16.06 14.24-14.03 6.94-52.3 17.21-68 18.22-7.84-4.53-14.85-5.96-21.03-4.3l-15.46 4.14c-2.42.65-4.2 1.95-6.15 3.08V32c0-17.67-14.33-32-32-32h-64c-17.67 0-32 14.33-32 32v64h128l101.66 396.94c3.31 12.36 15.9 22.24 31.36 18.1l15.45-4.14c6.18-1.66 11.53-6.4 16.06-14.24 13.91-6.88 52.18-17.2 68-18.22 7.84 4.53 14.85 5.96 21.03 4.3l15.46-4.14c15.45-4.14 21.41-18.99 18.09-31.35zm-134.4-7.06L348.64 92.37l61.82-16.56 92.07 343.82-61.82 16.56zM0 384h128V128H0v256zM96 0H32C14.33 0 0 14.33 0 32v64h128V32c0-17.67-14.33-32-32-32zM0 480c0 17.67 14.33 32 32 32h64c17.67 0 32-14.33 32-32v-64H0v64zm160-96h128V128H160v256zm0 96c0 17.67 14.33 32 32 32h64c17.67 0 32-14.33 32-32v-64H160v64z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-          Books
-        </a>
-      </li>
-<!-- END app/components/sidebar_item.rb -->
-              <!-- BEGIN app/components/sidebar_item.rb
--->      <li>
-        <a href="/authors" class="text-gray-400 hover:bg-white/5 hover:text-white group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold">
-          <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-6 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M240 208a64 64 0 1 0-64-64 64 64 0 0 0 64 64zm208 176V16a16 16 0 0 0-16-16H80A80 80 0 0 0 0 80v352a80 80 0 0 0 80 80h352a16 16 0 0 0 16-16v-16a16 16 0 0 0-12.9-15.7c-4.2-13-4.2-51.6 0-64.6A16 16 0 0 0 448 384zm-54 80H80a32 32 0 0 1 0-64h314c-2.7 17.3-2.7 46.7 0 64zm6-112H80a79.37 79.37 0 0 0-32 6.7V80a32 32 0 0 1 32-32h320zm-256-32h192a16 16 0 0 0 16-16v-22.4c0-31.81-30.09-57.6-67.2-57.6h-4.95a103.25 103.25 0 0 1-79.7 0h-5c-37.11 0-67.2 25.79-67.2 57.6V304A16 16 0 0 0 144 320z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-          Authors
-        </a>
       </li>
 <!-- END app/components/sidebar_item.rb -->
           </ul>
@@ -405,6 +353,1196 @@
       
     <div class="flow-root">
       <ul role="list" class="">
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/764" class="font-bold">Elysium Fire (The Prefect Dreyfus Emergencies, 2)</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2021-05-14">May 14, 2021</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/763" class="font-bold">Righteous (An IQ Novel, 2)</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2021-05-03">May 03, 2021</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-red-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M634.92 462.7l-288-448C341.03 5.54 330.89 0 320 0s-21.03 5.54-26.92 14.7l-288 448a32.001 32.001 0 0 0-1.17 32.64A32.004 32.004 0 0 0 32 512h576c11.71 0 22.48-6.39 28.09-16.67a31.983 31.983 0 0 0-1.17-32.63zM61.31 464l131.77-204.98L256 321.94 329.94 248h109.9L578.7 464H61.31zM320 61.59L408.98 200h-98.92L256 254.06l-36.36-36.36L320 61.59z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Ran the <a href="/calendar_races/178" class="font-bold">Trail of Four Winds 25k 2021</a> race.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2021-05-01">May 01, 2021</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/762" class="font-bold">The Killing Moon</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2021-04-26">Apr 26, 2021</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/761" class="font-bold">Mexican Gothic</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2021-04-18">Apr 18, 2021</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/760" class="font-bold">Rosewater (The Wormwood Trilogy, 1)</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2021-04-13">Apr 13, 2021</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/759" class="font-bold">These Lifeless Things (Solaris Satellites)</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2021-04-08">Apr 08, 2021</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/758" class="font-bold">The Shadow of the Wind (Penguin Drop Caps)</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2021-04-04">Apr 04, 2021</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/757" class="font-bold">IQ (An IQ Novel, 1)</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2021-03-24">Mar 24, 2021</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/756" class="font-bold">We Have Always Lived in the Castle (Penguin Vitae)</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2021-03-20">Mar 20, 2021</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/755" class="font-bold">The Affair of the Mysterious Letter</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2021-03-14">Mar 14, 2021</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/754" class="font-bold">Aurora Rising (The Prefect Dreyfus Emergencies, 1)</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2021-03-04">Mar 04, 2021</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/753" class="font-bold">Dark Matter</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2021-02-19">Feb 19, 2021</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/752" class="font-bold">Good Strategy Bad Strategy: The Difference and Why It Matters</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2021-02-14">Feb 14, 2021</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/750" class="font-bold">The Unspoken Name (The Serpent Gates, 1)</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2021-01-10">Jan 10, 2021</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/749" class="font-bold">Borne: A Novel</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2020-12-31">Dec 31, 2020</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/746" class="font-bold">Sisters of the Revolution: A Feminist Speculative Fiction Anthology</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2020-12-20">Dec 20, 2020</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/747" class="font-bold">Full Throttle: Stories</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2020-11-10">Nov 10, 2020</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/745" class="font-bold">In the Woods: the inspiration for the major new BBC drama series DUBLIN MURDERS (Dublin Murder Squad)</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2020-10-31">Oct 31, 2020</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/743" class="font-bold">Piranesi</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2020-10-11">Oct 11, 2020</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/744" class="font-bold">The Haunting of Hill House (Penguin Horror)</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2020-09-28">Sep 28, 2020</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/742" class="font-bold">Song of Solomon</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2020-09-23">Sep 23, 2020</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/739" class="font-bold">Ancillary Mercy (Imperial Radch (3))</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2020-08-01">Aug 01, 2020</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/740" class="font-bold">Exit Strategy: The Murderbot Diaries</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2020-07-30">Jul 30, 2020</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/738" class="font-bold">Rogue Protocol: The Murderbot Diaries (The Murderbot Diaries (3))</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2020-07-16">Jul 16, 2020</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/735" class="font-bold">The Stone Sky (The Broken Earth)</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2020-07-10">Jul 10, 2020</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/737" class="font-bold">Artificial Condition: The Murderbot Diaries (The Murderbot Diaries (2))</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2020-06-29">Jun 29, 2020</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/736" class="font-bold">Four by Four</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2020-06-20">Jun 20, 2020</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/733" class="font-bold">The Book of Cthulhu II: More Tales Inspired by H. P. Lovecraft</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2020-05-28">May 28, 2020</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/734" class="font-bold">Garden by the Sea</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2020-05-23">May 23, 2020</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/694" class="font-bold">Beloved</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2020-04-18">Apr 18, 2020</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/730" class="font-bold">The Business of Platforms: Strategy in the Age of Digital Competition, Innovation, and Power</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2020-03-16">Mar 16, 2020</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-red-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M634.92 462.7l-288-448C341.03 5.54 330.89 0 320 0s-21.03 5.54-26.92 14.7l-288 448a32.001 32.001 0 0 0-1.17 32.64A32.004 32.004 0 0 0 32 512h576c11.71 0 22.48-6.39 28.09-16.67a31.983 31.983 0 0 0-1.17-32.63zM61.31 464l131.77-204.98L256 321.94 329.94 248h109.9L578.7 464H61.31zM320 61.59L408.98 200h-98.92L256 254.06l-36.36-36.36L320 61.59z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Ran the <a href="/calendar_races/177" class="font-bold">Psycho Wyco Run Toto Run 50k 2020</a> race.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2020-02-22">Feb 22, 2020</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/725" class="font-bold">The Best Science Fiction of the Year: Volume Two</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2020-01-25">Jan 25, 2020</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="relative pb-8">
+              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
+              <div class="relative flex space-x-3">
+                <div>
+                  <!-- BEGIN app/components/timeline_icon.rb
+-->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
+      <!-- BEGIN app/components/icon.rb
+-->    <div >
+      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
+    </div><!-- END app/components/icon.rb -->
+    </span><!-- END app/components/timeline_icon.rb -->
+                </div>
+                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
+                  <div>
+                    <!-- BEGIN app/components/timeline_title.rb
+-->    <!-- BEGIN app/components/items_center.rb
+-->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
+      
+        <span>Finished <a href="/books/751" class="font-bold">The Valancourt Book of World Horror Stories: Volume 1</a>.</span>
+      
+      
+    
+    </div>
+<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
+                  </div>
+                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
+                    <!-- BEGIN app/components/timeline_date.rb
+-->    <time datetime="2020-01-24">Jan 24, 2020</time><!-- END app/components/timeline_date.rb -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
           <li>
             <div class="relative pb-8">
               <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
@@ -2615,1196 +3753,6 @@
               </div>
             </div>
           </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/668" class="font-bold">Memories of Ice (The Malazan Book of the Fallen, Book 3)</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2015-11-18">Nov 18, 2015</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/670" class="font-bold">A Red Country</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2015-09-24">Sep 24, 2015</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-red-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M634.92 462.7l-288-448C341.03 5.54 330.89 0 320 0s-21.03 5.54-26.92 14.7l-288 448a32.001 32.001 0 0 0-1.17 32.64A32.004 32.004 0 0 0 32 512h576c11.71 0 22.48-6.39 28.09-16.67a31.983 31.983 0 0 0-1.17-32.63zM61.31 464l131.77-204.98L256 321.94 329.94 248h109.9L578.7 464H61.31zM320 61.59L408.98 200h-98.92L256 254.06l-36.36-36.36L320 61.59z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Ran the <a href="/calendar_races/165" class="font-bold">Bigfoot 200 Miler 2015</a> race.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2015-08-07">Aug 07, 2015</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/669" class="font-bold">Deadhouse Gates (The Malazan Book of the Fallen, Book 2)</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2015-08-01">Aug 01, 2015</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/667" class="font-bold">The Hydrogen Sonata (Culture)</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2015-06-17">Jun 17, 2015</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/666" class="font-bold">The Prydain Chronicles</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2015-05-19">May 19, 2015</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-red-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M634.92 462.7l-288-448C341.03 5.54 330.89 0 320 0s-21.03 5.54-26.92 14.7l-288 448a32.001 32.001 0 0 0-1.17 32.64A32.004 32.004 0 0 0 32 512h576c11.71 0 22.48-6.39 28.09-16.67a31.983 31.983 0 0 0-1.17-32.63zM61.31 464l131.77-204.98L256 321.94 329.94 248h109.9L578.7 464H61.31zM320 61.59L408.98 200h-98.92L256 254.06l-36.36-36.36L320 61.59z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Ran the <a href="/calendar_races/29" class="font-bold">Fairview Half Marathon 2015</a> race.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2015-04-11">Apr 11, 2015</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/665" class="font-bold">How the World Became Quiet: Myths of the Past, Present, and Future</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2015-03-14">Mar 14, 2015</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/662" class="font-bold">Rad Dad: Dispatches from the Frontiers of Fatherhood</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2015-03-01">Mar 01, 2015</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-red-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M634.92 462.7l-288-448C341.03 5.54 330.89 0 320 0s-21.03 5.54-26.92 14.7l-288 448a32.001 32.001 0 0 0-1.17 32.64A32.004 32.004 0 0 0 32 512h576c11.71 0 22.48-6.39 28.09-16.67a31.983 31.983 0 0 0-1.17-32.63zM61.31 464l131.77-204.98L256 321.94 329.94 248h109.9L578.7 464H61.31zM320 61.59L408.98 200h-98.92L256 254.06l-36.36-36.36L320 61.59z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Ran the <a href="/calendar_races/164" class="font-bold">Run LOViT 100 Miler 2015</a> race.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2015-02-21">Feb 21, 2015</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/663" class="font-bold">The Deed of Paksenarrion: A Novel (Baen Fantasy)</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2015-02-01">Feb 01, 2015</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/661" class="font-bold">Best Served Cold</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2014-12-15">Dec 15, 2014</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/660" class="font-bold">Tower Lord (A Raven&#39;s Shadow Novel)</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2014-11-15">Nov 15, 2014</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/658" class="font-bold">Gardens of the Moon: Book One of The Malazan Book of the Fallen</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2014-10-19">Oct 19, 2014</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/659" class="font-bold">The Third Bear</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2014-10-10">Oct 10, 2014</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/655" class="font-bold">The Fall</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2014-09-07">Sep 07, 2014</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/657" class="font-bold">The Honey Month</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2014-08-29">Aug 29, 2014</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/656" class="font-bold">Tainaron: Mail from Another City</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2014-08-22">Aug 22, 2014</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/654" class="font-bold">The Best Horror of the Year Volume Five</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2014-08-03">Aug 03, 2014</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/653" class="font-bold">Engraved on the Eye</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2014-07-16">Jul 16, 2014</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/651" class="font-bold">The House on Durrow Street (The Magicians and Mrs. Quent)</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2014-07-13">Jul 13, 2014</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/650" class="font-bold">A Memory of Light (Wheel of Time, Book 14)</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2014-05-31">May 31, 2014</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/649" class="font-bold">Ancillary Justice</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2014-04-28">Apr 28, 2014</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/648" class="font-bold">Wool</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2014-04-19">Apr 19, 2014</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/647" class="font-bold">Towers of Midnight (Wheel of Time, Book Thirteen)</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2014-04-10">Apr 10, 2014</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/645" class="font-bold">The Best Horror of the Year Volume 4</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2014-04-10">Apr 10, 2014</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/644" class="font-bold">Annihilation: A Novel (Southern Reach Trilogy)</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2014-03-10">Mar 10, 2014</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/646" class="font-bold">The Compass of His Bones (and other stories)</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2014-03-07">Mar 07, 2014</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/643" class="font-bold">The Gathering Storm (Wheel of Time, Book 12)</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2014-03-03">Mar 03, 2014</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-red-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M634.92 462.7l-288-448C341.03 5.54 330.89 0 320 0s-21.03 5.54-26.92 14.7l-288 448a32.001 32.001 0 0 0-1.17 32.64A32.004 32.004 0 0 0 32 512h576c11.71 0 22.48-6.39 28.09-16.67a31.983 31.983 0 0 0-1.17-32.63zM61.31 464l131.77-204.98L256 321.94 329.94 248h109.9L578.7 464H61.31zM320 61.59L408.98 200h-98.92L256 254.06l-36.36-36.36L320 61.59z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Ran the <a href="/calendar_races/163" class="font-bold">Run LOViT 100k 2014</a> race.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2014-02-22">Feb 22, 2014</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-red-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M634.92 462.7l-288-448C341.03 5.54 330.89 0 320 0s-21.03 5.54-26.92 14.7l-288 448a32.001 32.001 0 0 0-1.17 32.64A32.004 32.004 0 0 0 32 512h576c11.71 0 22.48-6.39 28.09-16.67a31.983 31.983 0 0 0-1.17-32.63zM61.31 464l131.77-204.98L256 321.94 329.94 248h109.9L578.7 464H61.31zM320 61.59L408.98 200h-98.92L256 254.06l-36.36-36.36L320 61.59z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Ran the <a href="/calendar_races/162" class="font-bold">Bandera 100k 2014</a> race.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2014-01-11">Jan 11, 2014</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/641" class="font-bold">The Fifth Head of Cerberus</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2014-01-08">Jan 08, 2014</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/642" class="font-bold">House of Dreams: A Tor.Com Original</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2014-01-01">Jan 01, 2014</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/640" class="font-bold">The Beautiful Thing That Awaits Us All</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2013-12-31">Dec 31, 2013</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="relative pb-8">
-              <span aria-hidden="true" class="absolute top-4 left-4 -ml-px h-full w-0.5 bg-gray-200"></span>
-              <div class="relative flex space-x-3">
-                <div>
-                  <!-- BEGIN app/components/timeline_icon.rb
--->    <span class="bg-yellow-400 flex size-8 items-center justify-center rounded-full ring-8 ring-white text-gray-800">
-      <!-- BEGIN app/components/icon.rb
--->    <div >
-      <svg class="size-5 shrink-0 text-current" fill="currentColor" stroke="none" stroke-width="1.5"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Pro v5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc.--><path d="M128 152v-32c0-4.4 3.6-8 8-8h208c4.4 0 8 3.6 8 8v32c0 4.4-3.6 8-8 8H136c-4.4 0-8-3.6-8-8zm8 88h208c4.4 0 8-3.6 8-8v-32c0-4.4-3.6-8-8-8H136c-4.4 0-8 3.6-8 8v32c0 4.4 3.6 8 8 8zm299.1 159.7c-4.2 13-4.2 51.6 0 64.6 7.3 1.4 12.9 7.9 12.9 15.7v16c0 8.8-7.2 16-16 16H80c-44.2 0-80-35.8-80-80V80C0 35.8 35.8 0 80 0h352c8.8 0 16 7.2 16 16v368c0 7.8-5.5 14.2-12.9 15.7zm-41.1.3H80c-17.6 0-32 14.4-32 32 0 17.7 14.3 32 32 32h314c-2.7-17.3-2.7-46.7 0-64zm6-352H80c-17.7 0-32 14.3-32 32v278.7c9.8-4.3 20.6-6.7 32-6.7h320V48z"/></svg>
-    </div><!-- END app/components/icon.rb -->
-    </span><!-- END app/components/timeline_icon.rb -->
-                </div>
-                <div class="flex min-w-0 flex-1 justify-between space-x-4 pt-1.5">
-                  <div>
-                    <!-- BEGIN app/components/timeline_title.rb
--->    <!-- BEGIN app/components/items_center.rb
--->    <div class="text-sm text-gray-500 flex gap-2 items-center ">
-      
-        <span>Finished <a href="/books/639" class="font-bold">Knife of Dreams (The Wheel of Time, Book 11)</a>.</span>
-      
-      
-    
-    </div>
-<!-- END app/components/items_center.rb --><!-- END app/components/timeline_title.rb -->
-                  </div>
-                  <div class="text-right text-sm whitespace-nowrap text-gray-500">
-                    <!-- BEGIN app/components/timeline_date.rb
--->    <time datetime="2013-12-14">Dec 14, 2013</time><!-- END app/components/timeline_date.rb -->
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
       </ul>
     </div>
 
@@ -3866,9 +3814,6 @@
             &copy; 2026 Jeremy Day. All rights reserved.
           </p>
 
-            <p class="mt-8 text-center text-sm/6 text-gray-600 md:order-1 md:mt-0">
-              Published on November 8, 2026.
-            </p>
         </div>
       </div>
     </footer>
